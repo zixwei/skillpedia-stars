@@ -1,0 +1,36 @@
+name: count-stars
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - count_stars.py
+      - .github/workflows/count-stars.yml
+permissions:
+  contents: write
+  discussions: read
+concurrency: count-stars
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Count stars
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 count_stars.py --output stars.json
+      - name: Commit stars.json if changed
+        run: |
+          if git diff --quiet stars.json 2>/dev/null && [ -f stars.json ] && git ls-files --error-unmatch stars.json >/dev/null 2>&1; then
+            echo "no change"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add stars.json
+            git commit -m "Update stars.json"
+            git push
+          fi
