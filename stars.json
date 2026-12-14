@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T07:58:02.321634Z",
- "count": 200,
+ "generated_at": "2026-12-14T14:54:53.588552Z",
+ "count": 201,
  "stars": {
   "00-andruia-consultant": {
    "stars": 0,
@@ -876,6 +876,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/175",
    "number": 175
+  },
+  "accelerator-application": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/201",
+   "number": 201
   },
   "acceptance-criteria": {
    "stars": 0,
