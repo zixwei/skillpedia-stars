@@ -63,6 +63,25 @@ def eligible_count(users, now):
         seen[u["databaseId"]] = created
     return sum(1 for c in seen.values() if c <= cutoff)
 
+def merge_slug_discussions(rows, now):
+    """rows: [(slug, number, url, users)] -> stars dict.
+
+    Duplicate `star:<slug>` discussions (two users racing the prefilled
+    create form before sync_discussions.py runs) merge into one entry:
+    reactors union across duplicates (eligible_count dedupes by
+    databaseId) and the lowest-numbered discussion is canonical.
+    """
+    by_slug = {}
+    for slug, number, url, users in rows:
+        by_slug.setdefault(slug, []).append((number, url, users))
+    stars = {}
+    for slug, discs in by_slug.items():
+        discs.sort(key=lambda x: x[0])
+        users = [u for _, _, us in discs for u in us]
+        stars[slug] = {"stars": eligible_count(users, now),
+                       "discussion": discs[0][1], "number": discs[0][0]}
+    return stars
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--output", default="stars.json")
@@ -70,7 +89,7 @@ def main():
     args = ap.parse_args()
     token = sys.stdin.read().strip() if args.token_stdin else os.environ["GITHUB_TOKEN"]
     now = datetime.datetime.now(datetime.timezone.utc)
-    stars, cursor = {}, None
+    rows, cursor = [], None
     while True:
         data = gql(token, QUERY, {"cursor": cursor})
         conn = data["repository"]["discussions"]
@@ -88,11 +107,11 @@ def main():
                 rc = more["node"]["reactions"]
                 users += [n["user"] for n in rc["nodes"]]
                 page = rc["pageInfo"]
-            stars[slug] = {"stars": eligible_count(users, now),
-                           "discussion": d["url"], "number": d["number"]}
+            rows.append((slug, d["number"], d["url"], users))
         if not conn["pageInfo"]["hasNextPage"]:
             break
         cursor = conn["pageInfo"]["endCursor"]
+    stars = merge_slug_discussions(rows, now)
     payload = {"generated_at": now.isoformat().replace("+00:00", "Z"),
                "count": len(stars),
                "stars": dict(sorted(stars.items()))}

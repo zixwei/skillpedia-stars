@@ -24,6 +24,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 count_stars.py --output stars.json
       - name: Commit stars.json if changed
+        # Only main owns stars.json updates; on PR branches the count
+        # above is a smoke test and must not push data commits back
+        # onto the PR.
+        if: github.ref == 'refs/heads/main'
         run: |
           if git diff --quiet stars.json 2>/dev/null && [ -f stars.json ] && git ls-files --error-unmatch stars.json >/dev/null 2>&1; then
             echo "no change"
