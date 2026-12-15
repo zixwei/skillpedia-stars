@@ -20,7 +20,10 @@ permissions:
 # repository-scoped): the sync step below and the standalone sync
 # workflow can never create discussions at the same time, so the
 # list-then-create sync cannot produce duplicates.
-concurrency: sync-discussions
+# Only main shares the lane; PR-branch runs get their own group so
+# they cannot cancel a pending main sync run (observed 2026-12-15:
+# this PR's first push cancelled queued schedule run 49563197161).
+concurrency: ${{ github.ref == 'refs/heads/main' && 'sync-discussions' || format('count-stars-{0}', github.ref) }}
 jobs:
   count:
     runs-on: ubuntu-latest
