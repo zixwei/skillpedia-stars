@@ -3,14 +3,27 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+    inputs:
+      max_create:
+        description: "Max discussions to create this run"
+        default: "500"
   push:
     paths:
       - count_stars.py
+      - sync_discussions.py
       - .github/workflows/count-stars.yml
+      - .github/workflows/sync-discussions.yml
 permissions:
   contents: write
-  discussions: read
-concurrency: count-stars
+  discussions: write
+# Shared lane with sync-discussions.yml (concurrency groups are
+# repository-scoped): the sync step below and the standalone sync
+# workflow can never create discussions at the same time, so the
+# list-then-create sync cannot produce duplicates.
+# Only main shares the lane; PR-branch runs get their own group so
+# they cannot cancel a pending main sync run (observed 2026-12-15:
+# this PR's first push cancelled queued schedule run 49563197161).
+concurrency: ${{ github.ref == 'refs/heads/main' && 'sync-discussions' || format('count-stars-{0}', github.ref) }}
 jobs:
   count:
     runs-on: ubuntu-latest
@@ -19,6 +32,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Unit tests
+        run: python3 -m unittest test_stars -v
+      # Create missing star discussions in the same cycle, before
+      # counting. The standalone sync-discussions schedule was
+      # dropped/delayed for its first three cycles (2026-12-14/15,
+      # zero runs while count-stars schedule ran), so syncing here
+      # guarantees progress on every count cycle; the standalone
+      # workflow remains as a second chance 30 min earlier.
+      # Only main creates discussions; PR branches are smoke tests.
+      - name: Create missing star discussions
+        if: github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_CREATE: ${{ inputs.max_create || '500' }}
+        run: python3 sync_discussions.py --max-create "$MAX_CREATE"
       - name: Count stars
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
