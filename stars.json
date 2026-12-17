@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T13:05:59.334605Z",
- "count": 4807,
+ "generated_at": "2026-12-17T13:12:22.704825Z",
+ "count": 4857,
  "stars": {
   "00-andruia-consultant": {
    "stars": 0,
@@ -24031,6 +24031,256 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4810",
    "number": 4810
+  },
+  "coverai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4811",
+   "number": 4811
+  },
+  "cowork-plugin-customizer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4812",
+   "number": 4812
+  },
+  "cowork-to-code-bridge": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4813",
+   "number": 4813
+  },
+  "cpo-advisor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4814",
+   "number": 4814
+  },
+  "cpo-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4815",
+   "number": 4815
+  },
+  "cpp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4816",
+   "number": 4816
+  },
+  "cpp-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4817",
+   "number": 4817
+  },
+  "cpp-pro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4818",
+   "number": 4818
+  },
+  "cpu-optimization": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4819",
+   "number": 4819
+  },
+  "cqrs-implementation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4820",
+   "number": 4820
+  },
+  "cqrs-read-models": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4821",
+   "number": 4821
+  },
+  "cra-readiness__2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4822",
+   "number": 4822
+  },
+  "cra-vulnerability-obligations": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4823",
+   "number": 4823
+  },
+  "craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4824",
+   "number": 4824
+  },
+  "craft-anything": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4825",
+   "number": 4825
+  },
+  "craft-critique": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4826",
+   "number": 4826
+  },
+  "craft-explore": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4827",
+   "number": 4827
+  },
+  "craft-setup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4828",
+   "number": 4828
+  },
+  "craft-states": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4829",
+   "number": 4829
+  },
+  "craft-sync": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4830",
+   "number": 4830
+  },
+  "craft-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4831",
+   "number": 4831
+  },
+  "crafting-effective-readmes": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4832",
+   "number": 4832
+  },
+  "crashbytes-devops-engineer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4833",
+   "number": 4833
+  },
+  "crashbytes-product-manager": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4834",
+   "number": 4834
+  },
+  "crashbytes-scrum-master": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4835",
+   "number": 4835
+  },
+  "create": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4836",
+   "number": 4836
+  },
+  "create-a-b-test-entry-in-your-experiment-database": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4837",
+   "number": 4837
+  },
+  "create-a-new-customer-support-channel-and-invite-owners": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4838",
+   "number": 4838
+  },
+  "create-a-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4839",
+   "number": 4839
+  },
+  "create-ad-conversion-events-for-new-list-contacts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4840",
+   "number": 4840
+  },
+  "create-agent-adapter": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4841",
+   "number": 4841
+  },
+  "create-agentsmd": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4842",
+   "number": 4842
+  },
+  "create-ai-response-from-prompt-and-return-result": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4843",
+   "number": 4843
+  },
+  "create-ai-team-readme-in-google-docs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4844",
+   "number": 4844
+  },
+  "create-an-asset": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4845",
+   "number": 4845
+  },
+  "create-and-update-access-records-for-purchased-product": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4846",
+   "number": 4846
+  },
+  "create-approved-purchase-orders-from-supplier-approval-emails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4847",
+   "number": 4847
+  },
+  "create-architectural-decision-record": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4848",
+   "number": 4848
+  },
+  "create-architecture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4849",
+   "number": 4849
+  },
+  "create-asana-tasks-from-granola-action-items": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4850",
+   "number": 4850
+  },
+  "create-asana-tasks-from-starred-gmail-emails-with-ai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4851",
+   "number": 4851
+  },
+  "create-automated-email-reply-drafts-in-gmail": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4852",
+   "number": 4852
+  },
+  "create-backlog-items-from-product-wish-form-submissions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4853",
+   "number": 4853
+  },
+  "create-branch": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4854",
+   "number": 4854
+  },
+  "create-call-logs-and-email-recording-link-to-owner": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4855",
+   "number": 4855
+  },
+  "create-canvas": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4856",
+   "number": 4856
+  },
+  "create-canvas-extension": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4857",
+   "number": 4857
+  },
+  "create-change-of-manager-ticket-from-supervisor-email": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4858",
+   "number": 4858
+  },
+  "create-claims-database-entry-from-updated-sheet-rows": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4859",
+   "number": 4859
+  },
+  "create-clean-disposition-rows-in-master-sheet-fast": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4860",
+   "number": 4860
   },
   "zustand-store-ts-template": {
    "stars": 0,
