@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T13:12:22.704825Z",
- "count": 4857,
+ "generated_at": "2026-12-17T22:11:04.155927Z",
+ "count": 5107,
  "stars": {
   "00-andruia-consultant": {
    "stars": 0,
@@ -24281,6 +24281,1256 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4860",
    "number": 4860
+  },
+  "create-company-calendar-events-from-personal-calendar-updates": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4861",
+   "number": 4861
+  },
+  "create-consolidated-okr-metrics-list-for-program-teams": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4862",
+   "number": 4862
+  },
+  "create-contract-send-records-with-signer-contact-details": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4863",
+   "number": 4863
+  },
+  "create-contractor-bid-emails-from-updated-sheet-rows": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4864",
+   "number": 4864
+  },
+  "create-control-manifest": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4865",
+   "number": 4865
+  },
+  "create-cowork-plugin": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4866",
+   "number": 4866
+  },
+  "create-creative-asset-records-from-task-webhook-entries": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4867",
+   "number": 4867
+  },
+  "create-crm-lead-and-open-deal-from-booking": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4868",
+   "number": 4868
+  },
+  "create-customer-reference-records-in-shared-project-list": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4869",
+   "number": 4869
+  },
+  "create-daily-crawl-health-check-ticket-for-monitoring": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4870",
+   "number": 4870
+  },
+  "create-daily-viral-content-to-google-docs-and-slack": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4871",
+   "number": 4871
+  },
+  "create-data-context": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4872",
+   "number": 4872
+  },
+  "create-debt-records-and-attach-credit-pull-pd-fs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4873",
+   "number": 4873
+  },
+  "create-delay-log-for-deals-entering-document-delay-stage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4874",
+   "number": 4874
+  },
+  "create-design-md": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4875",
+   "number": 4875
+  },
+  "create-design-request-cards-from-inbound-email-requests": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4876",
+   "number": 4876
+  },
+  "create-design-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4877",
+   "number": 4877
+  },
+  "create-dispatch-orders-from-zero-paid-invoices-for-ops": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4878",
+   "number": 4878
+  },
+  "create-docker-mcp-tunnel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4879",
+   "number": 4879
+  },
+  "create-due-diligence-review-list-with-templated-tasks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4880",
+   "number": 4880
+  },
+  "create-employer-profile-and-push-to-onboarding-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4881",
+   "number": 4881
+  },
+  "create-end-to-end-test-scripts-from-sheet-user-stories": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4882",
+   "number": 4882
+  },
+  "create-epics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4883",
+   "number": 4883
+  },
+  "create-error-records-from-failed-automations-for-triage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4884",
+   "number": 4884
+  },
+  "create-final-video-from-new-uploads-into-shared-library": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4885",
+   "number": 4885
+  },
+  "create-formal-verification-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4886",
+   "number": 4886
+  },
+  "create-formatted-order-rows-from-incoming-order-emails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4887",
+   "number": 4887
+  },
+  "create-game-assets": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4888",
+   "number": 4888
+  },
+  "create-github-action-workflow-specification": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4889",
+   "number": 4889
+  },
+  "create-github-issue-feature-from-specification": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4890",
+   "number": 4890
+  },
+  "create-github-issues-feature-from-implementation-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4891",
+   "number": 4891
+  },
+  "create-github-issues-for-unmet-specification-requirements": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4892",
+   "number": 4892
+  },
+  "create-github-issues-from-slack-with-ai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4893",
+   "number": 4893
+  },
+  "create-habit-task-when-you-complete-a-todo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4894",
+   "number": 4894
+  },
+  "create-hourly-design-intake-snapshot-to-prioritize-work": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4895",
+   "number": 4895
+  },
+  "create-hourly-finance-report-records-in-your-reporting-table": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4896",
+   "number": 4896
+  },
+  "create-implementation-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4897",
+   "number": 4897
+  },
+  "create-induction-event-and-welcome-emails-for-new-hires": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4898",
+   "number": 4898
+  },
+  "create-internal-intake-records-from-partner-form-entries": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4899",
+   "number": 4899
+  },
+  "create-invoice-and-asn-records-from-incoming-c-xml": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4900",
+   "number": 4900
+  },
+  "create-invoices-and-expenses-from-new-table-rows": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4901",
+   "number": 4901
+  },
+  "create-issue-gate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4902",
+   "number": 4902
+  },
+  "create-it-ticket-for-updated-website-asset-record": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4903",
+   "number": 4903
+  },
+  "create-jira-help-desk-tickets-from-slack": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4904",
+   "number": 4904
+  },
+  "create-knowledge-base-file-records-for-support-reference": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4905",
+   "number": 4905
+  },
+  "create-kyc-packet-and-post-notification-to-channel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4906",
+   "number": 4906
+  },
+  "create-learning-account-and-assign-onboarding-groups-for-hires": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4907",
+   "number": 4907
+  },
+  "create-leave-calendar-events-and-send-approval-emails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4908",
+   "number": 4908
+  },
+  "create-llms": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4909",
+   "number": 4909
+  },
+  "create-loan-application-records-from-social-lead-forms": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4910",
+   "number": 4910
+  },
+  "create-m-a-deal-records-from-newsletter-emails-for-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4911",
+   "number": 4911
+  },
+  "create-mod": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4912",
+   "number": 4912
+  },
+  "create-monthly-board-summary-email-for-it-leadership": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4913",
+   "number": 4913
+  },
+  "create-monthly-investor-update-and-assign-drafting-task": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4914",
+   "number": 4914
+  },
+  "create-monthly-policy-admin-ticket-for-compliance-reviews": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4915",
+   "number": 4915
+  },
+  "create-monthly-release-notes-task-and-launch-checklist": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4916",
+   "number": 4916
+  },
+  "create-motion-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4917",
+   "number": 4917
+  },
+  "create-new-e-store-user-and-assign-access-roles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4918",
+   "number": 4918
+  },
+  "create-notion-database-entries-from-google-calendar-events": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4919",
+   "number": 4919
+  },
+  "create-or-update-public-post-from-project-webhook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4920",
+   "number": 4920
+  },
+  "create-parsed-lead-rows-from-incoming-customer-emails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4921",
+   "number": 4921
+  },
+  "create-payment-intents-from-new-billing-records-daily": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4922",
+   "number": 4922
+  },
+  "create-payroll-rows-from-extra-hours-form-submissions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4923",
+   "number": 4923
+  },
+  "create-performance-evaluation-cards-for-upcoming-staff-reviews": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4924",
+   "number": 4924
+  },
+  "create-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4925",
+   "number": 4925
+  },
+  "create-plugin": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4926",
+   "number": 4926
+  },
+  "create-po-records-from-new-purchase-order-pd-fs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4927",
+   "number": 4927
+  },
+  "create-pr": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4928",
+   "number": 4928
+  },
+  "create-probate-property-valuation-report-and-save-to-record": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4929",
+   "number": 4929
+  },
+  "create-quarkus-project": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4930",
+   "number": 4930
+  },
+  "create-readme": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4931",
+   "number": 4931
+  },
+  "create-release-trigger-from-merged-pull-request-commits": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4932",
+   "number": 4932
+  },
+  "create-review-records-and-assign-local-owners-for-follow-up": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4933",
+   "number": 4933
+  },
+  "create-roblox-game": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4934",
+   "number": 4934
+  },
+  "create-rule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4935",
+   "number": 4935
+  },
+  "create-sales-orders-and-line-items-from-purchases": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4936",
+   "number": 4936
+  },
+  "create-searchable-case-log-from-incoming-support-emails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4937",
+   "number": 4937
+  },
+  "create-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4938",
+   "number": 4938
+  },
+  "create-sku-level-product-records-from-each-online-order": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4939",
+   "number": 4939
+  },
+  "create-smartfolder": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4940",
+   "number": 4940
+  },
+  "create-specification": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4941",
+   "number": 4941
+  },
+  "create-spring-boot-java-project": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4942",
+   "number": 4942
+  },
+  "create-spring-boot-kotlin-project": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4943",
+   "number": 4943
+  },
+  "create-staff-bonus-records-when-appointments-are-added": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4944",
+   "number": 4944
+  },
+  "create-standardized-resized-image-copies-in-your-media-folder": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4945",
+   "number": 4945
+  },
+  "create-stories": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4946",
+   "number": 4946
+  },
+  "create-structured-meeting-records-in-your-tracking-sheet": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4947",
+   "number": 4947
+  },
+  "create-subagent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4948",
+   "number": 4948
+  },
+  "create-synonym-entries-from-document-word-list-into-cache": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4949",
+   "number": 4949
+  },
+  "create-tailored-sales-decks-from-incoming-request-webhook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4950",
+   "number": 4950
+  },
+  "create-technical-spike": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4951",
+   "number": 4951
+  },
+  "create-termination-letter-and-save-to-client-folder": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4952",
+   "number": 4952
+  },
+  "create-tldr-page": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4953",
+   "number": 4953
+  },
+  "create-verification-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4954",
+   "number": 4954
+  },
+  "create-viz": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4955",
+   "number": 4955
+  },
+  "create-vulnerability-records-and-alert-your-operations-team": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4956",
+   "number": 4956
+  },
+  "create-weekly-board-update-and-share-preparation-documents": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4957",
+   "number": 4957
+  },
+  "create-weekly-job-invoicing-performance-report-for-finance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4958",
+   "number": 4958
+  },
+  "create-weekly-video-performance-summaries-for-reporting-dashboards": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4959",
+   "number": 4959
+  },
+  "create-weight-log-record-from-client-sms-messages": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4960",
+   "number": 4960
+  },
+  "create-workday-pre-hires-from-ashby-hires-and-notify-hr": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4961",
+   "number": 4961
+  },
+  "create-zap-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4962",
+   "number": 4962
+  },
+  "creating-mermaid-dbt-dag": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4963",
+   "number": 4963
+  },
+  "creating-oracle-to-postgres-master-migration-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4964",
+   "number": 4964
+  },
+  "creating-oracle-to-postgres-migration-bug-report": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4965",
+   "number": 4965
+  },
+  "creating-oracle-to-postgres-migration-integration-tests": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4966",
+   "number": 4966
+  },
+  "creative": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4967",
+   "number": 4967
+  },
+  "creative-direction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4968",
+   "number": 4968
+  },
+  "creative-director": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4969",
+   "number": 4969
+  },
+  "creative-ideation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4970",
+   "number": 4970
+  },
+  "creative-intake": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4971",
+   "number": 4971
+  },
+  "creative-portfolio-resume": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4972",
+   "number": 4972
+  },
+  "creative-psychology-hooks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4973",
+   "number": 4973
+  },
+  "creative-thinking-for-research": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4974",
+   "number": 4974
+  },
+  "creative-web": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4975",
+   "number": 4975
+  },
+  "creator-commerce": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4976",
+   "number": 4976
+  },
+  "creator-content-auditor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4977",
+   "number": 4977
+  },
+  "creator-registry": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4978",
+   "number": 4978
+  },
+  "creator-seo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4979",
+   "number": 4979
+  },
+  "cred-omega": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4980",
+   "number": 4980
+  },
+  "cred-reuse": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4981",
+   "number": 4981
+  },
+  "credential-access": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4982",
+   "number": 4982
+  },
+  "credential-diagnostic": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4983",
+   "number": 4983
+  },
+  "credit-cycle-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4984",
+   "number": 4984
+  },
+  "crew-contract": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4985",
+   "number": 4985
+  },
+  "crewai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4986",
+   "number": 4986
+  },
+  "crewai-deep-dive": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4987",
+   "number": 4987
+  },
+  "crewai-multi-agent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4988",
+   "number": 4988
+  },
+  "crisis-response-planner": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4989",
+   "number": 4989
+  },
+  "crispr-screen-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4990",
+   "number": 4990
+  },
+  "critique": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4991",
+   "number": 4991
+  },
+  "critique-affordance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4992",
+   "number": 4992
+  },
+  "critique-brand-consistency": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4993",
+   "number": 4993
+  },
+  "critique-color": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4994",
+   "number": 4994
+  },
+  "critique-composition": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4995",
+   "number": 4995
+  },
+  "critique-five-dimensions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4996",
+   "number": 4996
+  },
+  "critique-information-density": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4997",
+   "number": 4997
+  },
+  "critique-report": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4998",
+   "number": 4998
+  },
+  "critique-typography": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/4999",
+   "number": 4999
+  },
+  "critique-ux-ten-phases": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5000",
+   "number": 5000
+  },
+  "critique-visual-hierarchy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5001",
+   "number": 5001
+  },
+  "crlf-injection": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5002",
+   "number": 5002
+  },
+  "crm-analytics-wave-generate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5003",
+   "number": 5003
+  },
+  "crm-autopilot": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5004",
+   "number": 5004
+  },
+  "crm-gap-finder": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5005",
+   "number": 5005
+  },
+  "crm-hygiene-check": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5006",
+   "number": 5006
+  },
+  "crm-practice": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5007",
+   "number": 5007
+  },
+  "crm-push-prep": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5008",
+   "number": 5008
+  },
+  "crm-specialist": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5009",
+   "number": 5009
+  },
+  "crm-template-source": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5010",
+   "number": 5010
+  },
+  "cro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5011",
+   "number": 5011
+  },
+  "cro-advisor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5012",
+   "number": 5012
+  },
+  "cro-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5013",
+   "number": 5013
+  },
+  "cron": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5014",
+   "number": 5014
+  },
+  "cron-doctor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5015",
+   "number": 5015
+  },
+  "cron-jobs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5016",
+   "number": 5016
+  },
+  "cron-monitoring": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5017",
+   "number": 5017
+  },
+  "cron-parser": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5018",
+   "number": 5018
+  },
+  "cron-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5019",
+   "number": 5019
+  },
+  "cross-chain-relayer-audit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5020",
+   "number": 5020
+  },
+  "cross-check-optical-designs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5021",
+   "number": 5021
+  },
+  "cross-eval": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5022",
+   "number": 5022
+  },
+  "cross-host-federation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5023",
+   "number": 5023
+  },
+  "cross-impact-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5024",
+   "number": 5024
+  },
+  "cross-layer-drift-sweep": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5025",
+   "number": 5025
+  },
+  "cross-model-code-review-codex-gemini-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5026",
+   "number": 5026
+  },
+  "cross-model-orchestration": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5027",
+   "number": 5027
+  },
+  "cross-platform-contract-propagation-audit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5028",
+   "number": 5028
+  },
+  "cross-platform-mobile-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5029",
+   "number": 5029
+  },
+  "cross-post-video-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5030",
+   "number": 5030
+  },
+  "cross-source-metric-reconciliation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5031",
+   "number": 5031
+  },
+  "crossbench": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5032",
+   "number": 5032
+  },
+  "crossframe": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5033",
+   "number": 5033
+  },
+  "crossframe-casebook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5034",
+   "number": 5034
+  },
+  "crossframe-critical": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5035",
+   "number": 5035
+  },
+  "crossframe-debate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5036",
+   "number": 5036
+  },
+  "crossframe-dialogue": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5037",
+   "number": 5037
+  },
+  "crossframe-essay": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5038",
+   "number": 5038
+  },
+  "crossframe-notebook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5039",
+   "number": 5039
+  },
+  "crossframe-org": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5040",
+   "number": 5040
+  },
+  "crossframe-public": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5041",
+   "number": 5041
+  },
+  "crossframe-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5042",
+   "number": 5042
+  },
+  "crossframe-suite": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5043",
+   "number": 5043
+  },
+  "crossframe-teach": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5044",
+   "number": 5044
+  },
+  "crt-matrix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5045",
+   "number": 5045
+  },
+  "crucible": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5046",
+   "number": 5046
+  },
+  "cruft-hunt": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5047",
+   "number": 5047
+  },
+  "crypto": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5048",
+   "number": 5048
+  },
+  "crypto-bd-agent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5049",
+   "number": 5049
+  },
+  "crypto-funding-oi": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5050",
+   "number": 5050
+  },
+  "cryptography-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5051",
+   "number": 5051
+  },
+  "crystal-ball": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5052",
+   "number": 5052
+  },
+  "crystallography-basics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5053",
+   "number": 5053
+  },
+  "cs-lifecycle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5054",
+   "number": 5054
+  },
+  "cs-onboard": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5055",
+   "number": 5055
+  },
+  "cs-ops": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5056",
+   "number": 5056
+  },
+  "cs-thesis-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5057",
+   "number": 5057
+  },
+  "csharp-async": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5058",
+   "number": 5058
+  },
+  "csharp-docs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5059",
+   "number": 5059
+  },
+  "csharp-dotnet": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5060",
+   "number": 5060
+  },
+  "csharp-dotnet-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5061",
+   "number": 5061
+  },
+  "csharp-lsp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5062",
+   "number": 5062
+  },
+  "csharp-mstest": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5063",
+   "number": 5063
+  },
+  "csharp-nunit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5064",
+   "number": 5064
+  },
+  "csharp-pro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5065",
+   "number": 5065
+  },
+  "csharp-tunit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5066",
+   "number": 5066
+  },
+  "csharp-xunit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5067",
+   "number": 5067
+  },
+  "cso": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5068",
+   "number": 5068
+  },
+  "csp-bypass-advanced": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5069",
+   "number": 5069
+  },
+  "csr-hosted-assessment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5070",
+   "number": 5070
+  },
+  "csr-prepare-campaign": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5071",
+   "number": 5071
+  },
+  "csr-run-campaign": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5072",
+   "number": 5072
+  },
+  "csr-support-bundle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5073",
+   "number": 5073
+  },
+  "csr-view-saved-run": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5074",
+   "number": 5074
+  },
+  "csrf": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5075",
+   "number": 5075
+  },
+  "csrf-cross-site-request-forgery": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5076",
+   "number": 5076
+  },
+  "csrx-proxmox-deploy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5077",
+   "number": 5077
+  },
+  "css-architecture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5078",
+   "number": 5078
+  },
+  "css-pro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5079",
+   "number": 5079
+  },
+  "csv-formula-injection": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5080",
+   "number": 5080
+  },
+  "csv-manual-export": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5081",
+   "number": 5081
+  },
+  "csv-pro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5082",
+   "number": 5082
+  },
+  "cta-follow": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5083",
+   "number": 5083
+  },
+  "ctf-sandbox": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5084",
+   "number": 5084
+  },
+  "ctf-sandbox-orchestrator": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5085",
+   "number": 5085
+  },
+  "ctf-triage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5086",
+   "number": 5086
+  },
+  "cto": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5087",
+   "number": 5087
+  },
+  "cto-advisor-decisions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5088",
+   "number": 5088
+  },
+  "cto-advisor-toolkit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5089",
+   "number": 5089
+  },
+  "cto-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5090",
+   "number": 5090
+  },
+  "ctr-leak": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5091",
+   "number": 5091
+  },
+  "ctr-predictor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5092",
+   "number": 5092
+  },
+  "ctx-doctor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5093",
+   "number": 5093
+  },
+  "ctx-stats": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5094",
+   "number": 5094
+  },
+  "ctx-upgrade": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5095",
+   "number": 5095
+  },
+  "cu-desktop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5096",
+   "number": 5096
+  },
+  "cube-spin": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5097",
+   "number": 5097
+  },
+  "cuboid-carousel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5098",
+   "number": 5098
+  },
+  "cucumber-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5099",
+   "number": 5099
+  },
+  "cuda-programming": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5100",
+   "number": 5100
+  },
+  "cui-app": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5101",
+   "number": 5101
+  },
+  "cui-py": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5102",
+   "number": 5102
+  },
+  "cui-style": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5103",
+   "number": 5103
+  },
+  "cui-web": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5104",
+   "number": 5104
+  },
+  "cuj-guardian": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5105",
+   "number": 5105
+  },
+  "culture-architect": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5106",
+   "number": 5106
+  },
+  "culture-retention": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5107",
+   "number": 5107
+  },
+  "cuopt-user-rules": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5108",
+   "number": 5108
+  },
+  "curlshot": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5109",
+   "number": 5109
+  },
+  "cursor-cli": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/5110",
+   "number": 5110
   },
   "zustand-store-ts-template": {
    "stars": 0,
