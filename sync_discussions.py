@@ -260,7 +260,7 @@ def fetch_index_skills(args):
 
 
 def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
-                  max_retries=3):
+                  max_retries=3, page_delay=0.5):
     repo_id = category_id = None
     existing = set()
     star_titles = 0
@@ -277,11 +277,13 @@ def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
                 break
             retry_after = parse_retry_after(headers)
             if is_rate_limit_error(status, errors):
-                if (retry_after is not None and retry_after <= max_rate_wait
-                        and attempt < max_retries):
-                    print(f"listing rate-limited; waiting {retry_after}s "
+                # Secondary limits often send no Retry-After, only
+                # "wait a few minutes"; 60 s is the bounded default.
+                wait = retry_after if retry_after is not None else 60
+                if wait <= max_rate_wait and attempt < max_retries:
+                    print(f"listing rate-limited; waiting {wait}s "
                           f"(retry {attempt + 1}/{max_retries})")
-                    sleep(retry_after)
+                    sleep(wait)
                     attempt += 1
                     continue
                 print("listing rate-limited; creating nothing this run")
@@ -314,6 +316,10 @@ def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
         if not conn["pageInfo"]["hasNextPage"]:
             break
         cursor = conn["pageInfo"]["endCursor"]
+        if page_delay > 0:
+            # Pace pagination: ~206 pages at full library, rapid
+            # paging is what trips secondary rate limits.
+            sleep(page_delay)
     if not category_id:
         print("stars discussion category not found", file=sys.stderr)
         raise SystemExit(1)
@@ -355,11 +361,11 @@ def create_missing(client, repo_id, category_id, missing, max_create, delay,
                 break
             if is_rate_limit_error(status, errors):
                 retry_after = parse_retry_after(headers)
-                if (retry_after is not None and retry_after <= max_rate_wait
-                        and rate_waits < 2):
+                wait = retry_after if retry_after is not None else 60
+                if wait <= max_rate_wait and rate_waits < 2:
                     print(f"rate-limited creating {slug}; waiting "
-                          f"{retry_after}s (wait {rate_waits + 1}/2)")
-                    sleep(retry_after)
+                          f"{wait}s (wait {rate_waits + 1}/2)")
+                    sleep(wait)
                     rate_waits += 1
                     continue
                 print(f"rate-limited while creating {slug}; "
@@ -400,6 +406,8 @@ def main():
                          "fall below this")
     ap.add_argument("--max-rate-wait", type=int, default=DEFAULT_MAX_RATE_WAIT,
                     help="honour Retry-After only up to this many seconds")
+    ap.add_argument("--listing-delay", type=float, default=0.5,
+                    help="seconds between discussion listing pages")
     ap.add_argument("--progress-file",
                     help="write a JSON progress checkpoint to this path")
     ap.add_argument("--dry-run", action="store_true")
@@ -479,7 +487,8 @@ def main():
     client = GraphQLClient(token)
     try:
         repo_id, category_id, existing, meta = list_existing(
-            client, max_rate_wait=args.max_rate_wait)
+            client, max_rate_wait=args.max_rate_wait,
+            page_delay=args.listing_delay)
     except SystemExit as e:
         checkpoint(status="rate_limited" if e.code == 0 else "error")
         raise
