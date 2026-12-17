@@ -116,7 +116,11 @@ def gql(token, query, variables, sleep=time.sleep):
         except urllib.error.URLError as e:
             status, headers, out = 0, {}, {"errors": [{"message": str(e.reason)}]}
         errors = out.get("errors") or []
-        rate_limited = status in (403, 429) or any(
+        # A 403 is a rate limit only with markers; a permission 403
+        # must fail loudly, not retry as throttling.
+        rate_limited = status == 429 or (
+            status == 403 and (headers.get("retry-after") is not None
+                or str(headers.get("x-ratelimit-remaining", "")).strip() == "0")) or any(
             isinstance(err, dict) and (
                 err.get("type") == "RATE_LIMITED"
                 or "rate limit" in (err.get("message") or "").lower()
@@ -124,7 +128,8 @@ def gql(token, query, variables, sleep=time.sleep):
             for err in errors)
         if not errors and status == 200:
             return out["data"]
-        wait = retry_wait(status if rate_limited or status != 200 else 403,
+        # HTTP 200 + RATE_LIMITED retries as a rate limit (403 shape).
+        wait = retry_wait(403 if rate_limited else status,
                           headers, attempt) if (rate_limited or status != 200) else None
         if wait is None:
             raise RuntimeError(f"GraphQL errors (HTTP {status}): {errors}")
