@@ -280,5 +280,64 @@ class ProgressFileTest(unittest.TestCase):
                 self.assertEqual(json.load(f)["created_this_run"], 200)
             self.assertFalse(os.path.exists(path + ".tmp"))
 
+
+
+class CountBackoffTest(unittest.TestCase):
+    def test_retry_wait_policy(self):
+        self.assertEqual(count_stars.retry_wait(403, {"retry-after": "45"}, 0), 45)
+        self.assertEqual(count_stars.retry_wait(429, {"retry-after": "9999"}, 0),
+                         count_stars.MAX_RETRY_WAIT)
+        wait = count_stars.retry_wait(403, {}, 0)
+        self.assertTrue(15 <= wait <= 17)
+        self.assertIsNone(count_stars.retry_wait(404, {}, 0))
+        self.assertIsNone(count_stars.retry_wait(403, {}, len(count_stars.RETRY_WAITS)))
+
+    def test_collect_rows_fetches_reactors_only_when_present(self):
+        pages = [
+            {"rateLimit": {"remaining": 4999}, "repository": {"discussions": {
+                "pageInfo": {"hasNextPage": True, "endCursor": "c1"},
+                "nodes": [
+                    {"id": "D1", "number": 1, "title": "star:a", "url": "u1",
+                     "reactions": {"totalCount": 0}},
+                    {"id": "D2", "number": 2, "title": "star:b", "url": "u2",
+                     "reactions": {"totalCount": 2}},
+                    {"id": "D3", "number": 3, "title": "Announcement", "url": "u3",
+                     "reactions": {"totalCount": 5}},
+                ]}}},
+            {"rateLimit": {"remaining": 4998}, "repository": {"discussions": {
+                "pageInfo": {"hasNextPage": False, "endCursor": None},
+                "nodes": [
+                    {"id": "D4", "number": 4, "title": "star:c", "url": "u4",
+                     "reactions": {"totalCount": 0}},
+                ]}}},
+        ]
+        reactor_calls = []
+        orig_gql, orig_fetch = count_stars.gql, count_stars.fetch_reactors
+        count_stars.gql = lambda token, q, v, sleep=None: pages.pop(0)
+        count_stars.fetch_reactors = lambda token, did, sleep=None, page_delay=0: (
+            reactor_calls.append(did) or [{"databaseId": 1,
+                                           "createdAt": "2026-01-01T00:00:00Z"}])
+        try:
+            rows = count_stars.collect_rows("tok", sleep=lambda s: None,
+                                            page_delay=0)
+        finally:
+            count_stars.gql, count_stars.fetch_reactors = orig_gql, orig_fetch
+        self.assertEqual(reactor_calls, ["D2"])
+        self.assertEqual([(r[0], len(r[3])) for r in rows],
+                         [("a", 0), ("b", 1), ("c", 0)])
+
+
+class ListingNoRetryAfterTest(unittest.TestCase):
+    def test_secondary_limit_without_header_waits_60(self):
+        client = FakeClient([
+            (None, [{"message": "You have exceeded a secondary rate limit"}], 403, {}),
+            listing_page(["star:a"]),
+        ])
+        sleeps = []
+        _, _, existing, _ = sync_discussions.list_existing(
+            client, sleep=sleeps.append, page_delay=0)
+        self.assertEqual(existing, {"a"})
+        self.assertEqual(sleeps, [60])
+
 if __name__ == "__main__":
     unittest.main()
