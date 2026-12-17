@@ -34,11 +34,21 @@ Safety properties:
   - Rate limits are checked, not just reacted to: listing responses
     carry rateLimit {cost, remaining, resetAt} (the field does not
     exist on Mutation); creation does not start when remaining
-    points fall below --rate-reserve, which is sized to cover a
-    whole batch's mutation cost. HTTP 403/429 or GraphQL RATE_LIMITED honours
+    points fall below --rate-reserve, and re-checks the reserve
+    against a fresh rateLimit query every 25 creations (mutation
+    responses carry no rateLimit field). A 403 counts as a rate
+    limit only with rate-limit markers (Retry-After,
+    x-ratelimit-remaining: 0, RATE_LIMITED, or a rate-limit
+    message); a permission 403 stops as permission_denied with a
+    non-zero exit instead of a silent green rate_limited. HTTP
+    429 or GraphQL RATE_LIMITED honours
     Retry-After when it is short (<= --max-rate-wait, bounded
     retries), otherwise stops the batch with partial progress and
     exit 0; the next scheduled run resumes.
+  - Definitive per-item create failures (validation errors, 422,
+    no discussion node) are recorded in the progress failures list
+    and the batch continues; the slug stays missing and is retried
+    next run without blocking later slugs.
   - Ambiguous create failures (network error / HTTP 5xx, where the
     discussion may or may not have been created) are never retried
     in-process: the batch stops and the next run's listing decides.
@@ -106,6 +116,15 @@ mutation($input: CreateDiscussionInput!) {
 """
 
 
+RATE_LIMIT_QUERY = """
+query { rateLimit { limit cost remaining resetAt } }
+"""
+
+
+class PermissionDeniedError(Exception):
+    pass
+
+
 def discussion_title(slug):
     return f"star:{slug}"
 
@@ -166,16 +185,27 @@ def clamp_pacing(max_create, delay):
     return max_create, delay, notes
 
 
-def is_rate_limit_error(http_status, gql_errors):
-    if http_status in (403, 429):
+def is_rate_limit_error(http_status, gql_errors, headers=None):
+    if http_status == 429:
+        return True
+    headers = headers or {}
+    if http_status == 403 and (
+            headers.get("retry-after") is not None
+            or str(headers.get("x-ratelimit-remaining", "")).strip() == "0"):
         return True
     for err in gql_errors or []:
         if isinstance(err, dict):
             if err.get("type") == "RATE_LIMITED":
                 return True
-            if "rate limit" in (err.get("message") or "").lower():
+            msg = (err.get("message") or "").lower()
+            if "rate limit" in msg or "secondary rate" in msg:
                 return True
     return False
+
+
+def is_permission_error(http_status, gql_errors, headers=None):
+    return http_status in (401, 403) and not is_rate_limit_error(
+        http_status, gql_errors, headers)
 
 
 def parse_retry_after(headers, now=None):
@@ -239,7 +269,9 @@ class GraphQLClient:
                 return body.get("data"), body.get("errors") or [], resp.status, headers
         except urllib.error.HTTPError as e:
             try:
-                gql_errors = json.loads(e.read().decode(errors="replace")).get("errors") or []
+                body = json.loads(e.read().decode(errors="replace"))
+                gql_errors = body.get("errors") or (
+                    [{"message": body["message"]}] if body.get("message") else [])
             except (ValueError, AttributeError):
                 gql_errors = []
             headers = {k.lower(): v for k, v in (e.headers or {}).items()}
@@ -276,7 +308,7 @@ def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
             if not errors:
                 break
             retry_after = parse_retry_after(headers)
-            if is_rate_limit_error(status, errors):
+            if is_rate_limit_error(status, errors, headers):
                 # Secondary limits often send no Retry-After, only
                 # "wait a few minutes"; 60 s is the bounded default.
                 wait = retry_after if retry_after is not None else 60
@@ -288,6 +320,10 @@ def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
                     continue
                 print("listing rate-limited; creating nothing this run")
                 raise SystemExit(0)
+            if is_permission_error(status, errors, headers):
+                print(f"listing permission denied (HTTP {status}): {errors}",
+                      file=sys.stderr)
+                raise PermissionDeniedError(str(errors))
             if (status == 0 or status >= 500) and attempt < max_retries:
                 wait = backoff_delay(attempt, jitter=random.uniform(0, 1))
                 print(f"listing transient error (HTTP {status}); "
@@ -335,8 +371,10 @@ def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
 def create_missing(client, repo_id, category_id, missing, max_create, delay,
                    sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
                    rate_reserve=DEFAULT_RATE_RESERVE, rate_limit=None,
-                   on_progress=None):
+                   on_progress=None, failures=None):
     created = []
+    if failures is None:
+        failures = []
     batch = missing[:max_create]
     for skill in batch:
         slug = skill["slug"]
@@ -359,7 +397,7 @@ def create_missing(client, repo_id, category_id, missing, max_create, delay,
                 rate_limit = data["rateLimit"]
             if not errors:
                 break
-            if is_rate_limit_error(status, errors):
+            if is_rate_limit_error(status, errors, headers):
                 retry_after = parse_retry_after(headers)
                 wait = retry_after if retry_after is not None else 60
                 if wait <= max_rate_wait and rate_waits < 2:
@@ -371,27 +409,62 @@ def create_missing(client, repo_id, category_id, missing, max_create, delay,
                 print(f"rate-limited while creating {slug}; "
                       f"stopping with partial progress")
                 return created, "rate_limited", rate_limit
+            if is_permission_error(status, errors, headers):
+                print(f"create permission denied for {slug} "
+                      f"(HTTP {status}): {errors}", file=sys.stderr)
+                return created, "permission_denied", rate_limit
             if status == 0 or status >= 500:
                 print(f"ambiguous create failure for {slug} (HTTP {status}): "
                       f"{errors}; not retrying, next listing decides",
                       file=sys.stderr)
                 return created, "ambiguous_error", rate_limit
-            print(f"create failed for {slug}: {errors}", file=sys.stderr)
-            return created, "error", rate_limit
-        disc = ((data or {}).get("createDiscussion") or {}).get("discussion")
+            # Definitive per-item failure: record and continue so one
+            # bad slug cannot poison the whole backfill. It stays in
+            # missing and is retried next run.
+            print(f"create failed for {slug}: {errors}; "
+                  f"recording failure and continuing", file=sys.stderr)
+            failures.append({"slug": slug, "error": str(errors),
+                             "http_status": status})
+            break
+        disc = ((data or {}).get("createDiscussion") or {}).get("discussion") \
+            if not errors else None
+        if errors:
+            if on_progress:
+                on_progress(created, slug, rate_limit)
+            if delay > 0:
+                sleep(delay)
+            continue
         if not disc:
-            print(f"unexpected create response for {slug}", file=sys.stderr)
-            return created, "error", rate_limit
+            print(f"unexpected create response for {slug}; "
+                  f"recording failure and continuing", file=sys.stderr)
+            failures.append({"slug": slug,
+                             "error": "no discussion node in response",
+                             "http_status": status})
+            if on_progress:
+                on_progress(created, slug, rate_limit)
+            if delay > 0:
+                sleep(delay)
+            continue
         created.append((slug, disc["url"]))
         if on_progress:
             on_progress(created, slug, rate_limit)
-        if len(created) % 25 == 0:
+        if len(created) % 25 == 0 and len(created) + len(failures) < len(batch):
+            # Mutation responses carry no rateLimit; refresh it so
+            # the reserve check uses current points, not listing-time.
+            rdata, rerrors, rstatus, rheaders = client.request(
+                RATE_LIMIT_QUERY)
+            if is_permission_error(rstatus, rerrors, rheaders):
+                return created, "permission_denied", rate_limit
+            if is_rate_limit_error(rstatus, rerrors, rheaders):
+                return created, "rate_limited", rate_limit
+            if (rdata or {}).get("rateLimit"):
+                rate_limit = rdata["rateLimit"]
             remaining_pts = (rate_limit or {}).get("remaining")
             print(f"progress created {len(created)}/{len(batch)} "
                   f"last {slug} rate_remaining {remaining_pts}")
         if len(created) < len(batch) and delay > 0:
             sleep(delay)
-    return created, "complete", rate_limit
+    return created, ("complete_with_failures" if failures else "complete"), rate_limit
 
 
 def main():
@@ -438,6 +511,7 @@ def main():
         "remaining_after": None,
         "batches_remaining_estimate": None,
         "rate_limit": None,
+        "failures": [],
         "only_slug": args.only_slug,
         "dry_run": args.dry_run,
     }
@@ -489,6 +563,9 @@ def main():
         repo_id, category_id, existing, meta = list_existing(
             client, max_rate_wait=args.max_rate_wait,
             page_delay=args.listing_delay)
+    except PermissionDeniedError:
+        checkpoint(status="permission_denied")
+        return 1
     except SystemExit as e:
         checkpoint(status="rate_limited" if e.code == 0 else "error")
         raise
@@ -513,13 +590,16 @@ def main():
     def on_progress(created, slug, rate_limit):
         checkpoint(created=created, last_slug=slug, rate_limit=rate_limit)
 
+    failures = progress["failures"]
     created, status, rate_limit = create_missing(
         client, repo_id, category_id, missing, args.max_create, args.delay,
         max_rate_wait=args.max_rate_wait, rate_reserve=args.rate_reserve,
-        rate_limit=meta["rate_limit"], on_progress=on_progress)
+        rate_limit=meta["rate_limit"], on_progress=on_progress,
+        failures=failures)
 
-    if status == "complete":
-        final_status = "complete" if len(missing) <= len(created) else "batch_complete"
+    if status in ("complete", "complete_with_failures"):
+        done = len(missing) <= len(created) + len(failures)
+        final_status = status if done else "batch_complete"
     else:
         final_status = status
     checkpoint(status=final_status, created=created, rate_limit=rate_limit)
@@ -527,7 +607,7 @@ def main():
     for slug, url in created[:10]:
         print(f"  {slug} -> {url}")
     print(f"remaining {len(missing) - len(created)}")
-    return 1 if status == "error" else 0
+    return 1 if status in ("error", "permission_denied", "complete_with_failures") else 0
 
 
 if __name__ == "__main__":
