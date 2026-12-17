@@ -1,14 +1,22 @@
 name: sync-discussions
 on:
   schedule:
-    # 30 min before each count-stars run (:17), so newly created
-    # discussions are counted in the same cycle.
-    - cron: "47 */6 * * *"
+    # Hourly backfill batch: 200 creations at 2 s spacing
+    # (30/minute, 200/hour), well under GitHub's secondary
+    # content-creation limits (~80/minute, ~500/hour) even with
+    # the count-stars fallback batch (50 every 6 h) in the same
+    # hour. A ~16k backlog drains in roughly 3-4 days; after
+    # that each run only creates discussions for newly ingested
+    # skills. See README "Backfill plan".
+    - cron: "47 * * * *"
   workflow_dispatch:
     inputs:
       max_create:
-        description: "Max discussions to create this run"
-        default: "500"
+        description: "Max discussions to create this run (hard cap 400)"
+        default: "200"
+      only_slug:
+        description: "Only this slug (acceptance test; empty = batch)"
+        default: ""
 permissions:
   contents: read
   discussions: write
@@ -26,5 +34,34 @@ jobs:
       - name: Create missing star discussions
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MAX_CREATE: ${{ inputs.max_create || '500' }}
-        run: python3 sync_discussions.py --max-create "$MAX_CREATE"
+          MAX_CREATE: ${{ inputs.max_create || '200' }}
+          ONLY_SLUG: ${{ inputs.only_slug || '' }}
+        run: |
+          if [ -n "$ONLY_SLUG" ]; then
+            python3 sync_discussions.py --max-create "$MAX_CREATE" \
+              --only-slug "$ONLY_SLUG" \
+              --progress-file backfill-progress.json
+          else
+            python3 sync_discussions.py --max-create "$MAX_CREATE" \
+              --progress-file backfill-progress.json
+          fi
+      - name: Progress summary
+        if: always()
+        run: |
+          if [ -f backfill-progress.json ]; then
+            {
+              echo '### Star discussion backfill progress'
+              echo '```json'
+              cat backfill-progress.json
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+            cat backfill-progress.json
+          fi
+      - name: Upload progress checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backfill-progress-${{ github.run_id }}
+          path: backfill-progress.json
+          if-no-files-found: ignore
+          retention-days: 30
