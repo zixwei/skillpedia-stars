@@ -339,5 +339,13 @@ class ListingNoRetryAfterTest(unittest.TestCase):
         self.assertEqual(existing, {"a"})
         self.assertEqual(sleeps, [60])
 
+
+class MutationShapeTest(unittest.TestCase):
+    def test_create_mutation_has_no_ratelimit_field(self):
+        # rateLimit exists on Query, not Mutation; including it made
+        # every create fail validation (caught by the 1-slug dispatch).
+        self.assertNotIn("rateLimit", sync_discussions.CREATE_MUTATION)
+        self.assertIn("rateLimit", sync_discussions.INITIAL_QUERY)
+
 if __name__ == "__main__":
     unittest.main()
