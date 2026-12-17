@@ -31,10 +31,11 @@ Safety properties:
   - Never creates from a partial listing: if discussion pagination
     cannot complete, the run creates nothing, so a rate-limited
     listing cannot produce duplicates.
-  - Rate limits are checked, not just reacted to: every GraphQL
-    response carries rateLimit {cost, remaining, resetAt}; creation
-    does not start (or stops) when remaining points fall below
-    --rate-reserve. HTTP 403/429 or GraphQL RATE_LIMITED honours
+  - Rate limits are checked, not just reacted to: listing responses
+    carry rateLimit {cost, remaining, resetAt} (the field does not
+    exist on Mutation); creation does not start when remaining
+    points fall below --rate-reserve, which is sized to cover a
+    whole batch's mutation cost. HTTP 403/429 or GraphQL RATE_LIMITED honours
     Retry-After when it is short (<= --max-rate-wait, bounded
     retries), otherwise stops the batch with partial progress and
     exit 0; the next scheduled run resumes.
@@ -98,7 +99,6 @@ query($cursor: String) {
 
 CREATE_MUTATION = """
 mutation($input: CreateDiscussionInput!) {
-  rateLimit { limit cost remaining resetAt }
   createDiscussion(input: $input) {
     discussion { number url }
   }
