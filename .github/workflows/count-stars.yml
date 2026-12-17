@@ -3,10 +3,6 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
-    inputs:
-      max_create:
-        description: "Max discussions to create this run"
-        default: "500"
   push:
     paths:
       - count_stars.py
@@ -38,15 +34,18 @@ jobs:
       # counting. The standalone sync-discussions schedule was
       # dropped/delayed for its first three cycles (2026-12-14/15,
       # zero runs while count-stars schedule ran), so syncing here
-      # guarantees progress on every count cycle; the standalone
-      # workflow remains as a second chance 30 min earlier.
+      # guarantees progress on every count cycle. The standalone
+      # sync workflow now runs hourly (200/batch) and does the
+      # bulk of the backfill; this step is only a 50/batch
+      # fallback so the two together stay under GitHub's
+      # secondary content-creation limit (~500/hour).
       # Only main creates discussions; PR branches are smoke tests.
       - name: Create missing star discussions
         if: github.ref == 'refs/heads/main'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MAX_CREATE: ${{ inputs.max_create || '500' }}
-        run: python3 sync_discussions.py --max-create "$MAX_CREATE"
+          MAX_CREATE: '50'
+        run: python3 sync_discussions.py --max-create "$MAX_CREATE" --progress-file backfill-progress.json
       - name: Count stars
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
