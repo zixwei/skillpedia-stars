@@ -11,7 +11,9 @@ How it works:
   in one bounded batch. New skills therefore enter counting
   automatically.
 - `count_stars.py` (workflow: every 6 h) scans all `star:<slug>`
-  discussions, counts 👍 reactions from accounts at least 30 days old
+  discussions (light listing: reaction totals only, reactors
+  fetched only when present; pages spaced, rate limits retried
+  with backoff), counts 👍 reactions from accounts at least 30 days old
   (deduplicated by account), merges duplicate discussions per slug,
   and writes `stars.json`, which skill pages fetch client-side to
   show the count and link the button.
