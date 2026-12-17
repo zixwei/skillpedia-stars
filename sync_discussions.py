@@ -1,26 +1,52 @@
 #!/usr/bin/env python3
-"""Ensure every Skillpedia skill has a star discussion.
+"""Ensure every Skillpedia skill has a star discussion (resumable backfill).
 
-A star is a 👍 reaction on a discussion titled `star:<slug>` in this
-repo; count_stars.py turns those reactions into stars.json. This sync
-keeps the discussion set complete without manual expansion work:
+A star is a thumbs-up reaction on a discussion titled `star:<slug>` in
+this repo; count_stars.py turns those reactions into stars.json. This
+sync keeps the discussion set complete without manual expansion work:
 
   1. read the published skill list (Skillpedia api/index.json, built
      from the same skill-dir rule as the site pages);
-  2. list existing `star:<slug>` discussions;
-  3. create the missing ones, throttled (--max-create per run,
-     --delay seconds apart), so a new skill ingested into Skillpedia
-     gets its discussion — and therefore enters counting — on the next
-     scheduled run.
+  2. list existing `star:<slug>` discussions (complete listing or
+     nothing is created);
+  3. create the missing ones in one bounded batch, so a new skill
+     ingested into Skillpedia gets its discussion - and therefore
+     enters counting - on the next scheduled run.
+
+Backfill pacing (full library is ~20k skills; see README "Backfill
+plan"): the scheduled workflow runs hourly with --max-create 200 and
+--delay 2 (30 creations/minute, 200/hour). That stays well under
+GitHub's secondary rate limits for content creation (about
+80/minute and 500/hour) even when the count-stars fallback batch
+(50, every 6 h) lands in the same hour, and finishes a ~16k backlog
+in roughly 3-4 days. Hard caps below keep a manual dispatch from
+bursting past those limits: --max-create is clamped to 400 and
+--delay to at least 1.5 s.
 
 Safety properties:
-  - Idempotent: existing titles are never recreated.
+  - Idempotent / resumable: existing titles are never recreated, so
+    any interrupted run is resumed by simply running again; the next
+    complete listing skips everything already created. There is no
+    cursor to corrupt - GitHub itself is the checkpoint.
   - Never creates from a partial listing: if discussion pagination
-    cannot complete, the run creates nothing and exits 0 (the next
-    scheduled run retries), so a rate-limited listing cannot produce
-    duplicates.
-  - Rate limits (HTTP 403/429 or GraphQL RATE_LIMITED) stop creation
-    and exit 0 with partial progress; other errors exit 1.
+    cannot complete, the run creates nothing, so a rate-limited
+    listing cannot produce duplicates.
+  - Rate limits are checked, not just reacted to: every GraphQL
+    response carries rateLimit {cost, remaining, resetAt}; creation
+    does not start (or stops) when remaining points fall below
+    --rate-reserve. HTTP 403/429 or GraphQL RATE_LIMITED honours
+    Retry-After when it is short (<= --max-rate-wait, bounded
+    retries), otherwise stops the batch with partial progress and
+    exit 0; the next scheduled run resumes.
+  - Ambiguous create failures (network error / HTTP 5xx, where the
+    discussion may or may not have been created) are never retried
+    in-process: the batch stops and the next run's listing decides.
+    Read-only listing pages do retry transient failures with
+    exponential backoff.
+  - Progress is observable: --progress-file writes a JSON checkpoint
+    atomically after every creation (totals, created, remaining,
+    last slug, rate-limit state, status); the workflow uploads it as
+    an artifact and prints it to the run summary.
 
 Discussion title/body format mirrors the pilot discussions and
 site/src/lib/star.mjs in zixwei/Skillpedia; keep the two in sync.
@@ -29,8 +55,11 @@ Token comes from GITHUB_TOKEN env (Actions) or stdin with
 --only-slug restricts the run to one skill (acceptance tests).
 """
 import argparse
+import datetime
+import email.utils
 import json
 import os
+import random
 import sys
 import time
 import urllib.error
@@ -45,12 +74,21 @@ SKILL_URL_TEMPLATE = "https://zixwei.github.io/Skillpedia/skills/{slug}/"
 USER_AGENT = "skillpedia-stars-sync"
 TIMEOUT = 60
 
+HARD_MAX_CREATE = 400
+MIN_DELAY = 1.5
+DEFAULT_MAX_CREATE = 200
+DEFAULT_DELAY = 2.0
+DEFAULT_RATE_RESERVE = 300
+DEFAULT_MAX_RATE_WAIT = 90
+
 INITIAL_QUERY = """
 query($cursor: String) {
+  rateLimit { limit cost remaining resetAt }
   repository(owner: "zixwei", name: "skillpedia-stars") {
     id
     discussionCategories(first: 20) { nodes { id slug } }
     discussions(first: 100, after: $cursor) {
+      totalCount
       pageInfo { hasNextPage endCursor }
       nodes { number title }
     }
@@ -60,6 +98,7 @@ query($cursor: String) {
 
 CREATE_MUTATION = """
 mutation($input: CreateDiscussionInput!) {
+  rateLimit { limit cost remaining resetAt }
   createDiscussion(input: $input) {
     discussion { number url }
   }
@@ -95,8 +134,36 @@ def parse_existing_slugs(titles):
     return slugs
 
 
+def dedupe_index(index_skills):
+    seen = set()
+    skills = []
+    duplicates = 0
+    for skill in index_skills:
+        slug = skill["slug"]
+        if slug in seen:
+            duplicates += 1
+            continue
+        seen.add(slug)
+        skills.append(skill)
+    return skills, duplicates
+
+
 def compute_missing(index_skills, existing_slugs):
     return [s for s in index_skills if s["slug"] not in existing_slugs]
+
+
+def clamp_pacing(max_create, delay):
+    notes = []
+    if max_create < 0:
+        notes.append(f"max-create {max_create} clamped to 0")
+        max_create = 0
+    if max_create > HARD_MAX_CREATE:
+        notes.append(f"max-create {max_create} clamped to {HARD_MAX_CREATE} (hard cap)")
+        max_create = HARD_MAX_CREATE
+    if delay < MIN_DELAY:
+        notes.append(f"delay {delay} clamped to {MIN_DELAY} (minimum spacing)")
+        delay = MIN_DELAY
+    return max_create, delay, notes
 
 
 def is_rate_limit_error(http_status, gql_errors):
@@ -111,8 +178,45 @@ def is_rate_limit_error(http_status, gql_errors):
     return False
 
 
+def parse_retry_after(headers, now=None):
+    if not headers:
+        return None
+    value = headers.get("retry-after")
+    if value is None:
+        return None
+    value = str(value).strip()
+    try:
+        return max(0, int(value))
+    except ValueError:
+        pass
+    try:
+        when = email.utils.parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when is None:
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=datetime.timezone.utc)
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    return max(0, int((when - now).total_seconds()))
+
+
+def backoff_delay(attempt, base=5.0, cap=60.0, jitter=0.0):
+    return min(cap, base * (2 ** attempt)) + jitter
+
+
+def write_progress(path, payload):
+    if not path:
+        return
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
 class GraphQLClient:
-    """Returns (data, gql_errors, http_status); never raises for HTTP."""
+    """request() -> (data, gql_errors, http_status, headers)."""
 
     def __init__(self, token):
         self.headers = {
@@ -131,15 +235,17 @@ class GraphQLClient:
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 body = json.loads(resp.read().decode())
-                return body.get("data"), body.get("errors") or [], resp.status
+                headers = {k.lower(): v for k, v in resp.headers.items()}
+                return body.get("data"), body.get("errors") or [], resp.status, headers
         except urllib.error.HTTPError as e:
             try:
                 gql_errors = json.loads(e.read().decode(errors="replace")).get("errors") or []
             except (ValueError, AttributeError):
                 gql_errors = []
-            return None, gql_errors, e.code
+            headers = {k.lower(): v for k, v in (e.headers or {}).items()}
+            return None, gql_errors, e.code, headers
         except urllib.error.URLError as e:
-            return None, [{"message": f"network error: {e.reason}"}], 0
+            return None, [{"message": f"network error: {e.reason}"}], 0, {}
 
 
 def fetch_index_skills(args):
@@ -153,21 +259,44 @@ def fetch_index_skills(args):
     return data["skills"]
 
 
-def list_existing(client):
-    """Return (repo_id, stars_category_id, existing_slugs) or raise
-    SystemExit(0) on rate limit / SystemExit(1) on other errors. The
-    listing must be complete before anything is created."""
+def list_existing(client, sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
+                  max_retries=3):
     repo_id = category_id = None
     existing = set()
+    star_titles = 0
+    total = None
+    pages = 0
+    rate_limit = None
     cursor = None
     while True:
-        data, errors, status = client.request(INITIAL_QUERY, {"cursor": cursor})
-        if errors:
+        attempt = 0
+        while True:
+            data, errors, status, headers = client.request(
+                INITIAL_QUERY, {"cursor": cursor})
+            if not errors:
+                break
+            retry_after = parse_retry_after(headers)
             if is_rate_limit_error(status, errors):
+                if (retry_after is not None and retry_after <= max_rate_wait
+                        and attempt < max_retries):
+                    print(f"listing rate-limited; waiting {retry_after}s "
+                          f"(retry {attempt + 1}/{max_retries})")
+                    sleep(retry_after)
+                    attempt += 1
+                    continue
                 print("listing rate-limited; creating nothing this run")
                 raise SystemExit(0)
+            if (status == 0 or status >= 500) and attempt < max_retries:
+                wait = backoff_delay(attempt, jitter=random.uniform(0, 1))
+                print(f"listing transient error (HTTP {status}); "
+                      f"backing off {wait:.1f}s (retry {attempt + 1}/{max_retries})")
+                sleep(wait)
+                attempt += 1
+                continue
             print(f"listing error: {errors}", file=sys.stderr)
             raise SystemExit(1)
+        if (data or {}).get("rateLimit"):
+            rate_limit = data["rateLimit"]
         repo = (data or {}).get("repository")
         if not repo:
             print("unexpected listing response: no repository", file=sys.stderr)
@@ -177,14 +306,86 @@ def list_existing(client):
             if cat["slug"] == "stars":
                 category_id = cat["id"]
         conn = repo["discussions"]
-        existing.update(parse_existing_slugs([n["title"] for n in conn["nodes"]]))
+        total = conn.get("totalCount", total)
+        titles = [n["title"] for n in conn["nodes"]]
+        star_titles += sum(1 for t in titles if t.startswith("star:"))
+        existing.update(parse_existing_slugs(titles))
+        pages += 1
         if not conn["pageInfo"]["hasNextPage"]:
             break
         cursor = conn["pageInfo"]["endCursor"]
     if not category_id:
         print("stars discussion category not found", file=sys.stderr)
         raise SystemExit(1)
-    return repo_id, category_id, existing
+    meta = {
+        "total_discussions": total,
+        "duplicate_titles": star_titles - len(existing),
+        "pages": pages,
+        "rate_limit": rate_limit,
+    }
+    return repo_id, category_id, existing, meta
+
+
+def create_missing(client, repo_id, category_id, missing, max_create, delay,
+                   sleep=time.sleep, max_rate_wait=DEFAULT_MAX_RATE_WAIT,
+                   rate_reserve=DEFAULT_RATE_RESERVE, rate_limit=None,
+                   on_progress=None):
+    created = []
+    batch = missing[:max_create]
+    for skill in batch:
+        slug = skill["slug"]
+        if rate_limit and rate_limit.get("remaining") is not None \
+                and rate_limit["remaining"] < rate_reserve:
+            print(f"rate-limit reserve reached (remaining "
+                  f"{rate_limit['remaining']} < {rate_reserve}, resets "
+                  f"{rate_limit.get('resetAt')}); stopping batch")
+            return created, "rate_limited", rate_limit
+        variables = {"input": {
+            "repositoryId": repo_id,
+            "categoryId": category_id,
+            "title": discussion_title(slug),
+            "body": discussion_body(slug, skill.get("description"), skill.get("url")),
+        }}
+        rate_waits = 0
+        while True:
+            data, errors, status, headers = client.request(CREATE_MUTATION, variables)
+            if (data or {}).get("rateLimit"):
+                rate_limit = data["rateLimit"]
+            if not errors:
+                break
+            if is_rate_limit_error(status, errors):
+                retry_after = parse_retry_after(headers)
+                if (retry_after is not None and retry_after <= max_rate_wait
+                        and rate_waits < 2):
+                    print(f"rate-limited creating {slug}; waiting "
+                          f"{retry_after}s (wait {rate_waits + 1}/2)")
+                    sleep(retry_after)
+                    rate_waits += 1
+                    continue
+                print(f"rate-limited while creating {slug}; "
+                      f"stopping with partial progress")
+                return created, "rate_limited", rate_limit
+            if status == 0 or status >= 500:
+                print(f"ambiguous create failure for {slug} (HTTP {status}): "
+                      f"{errors}; not retrying, next listing decides",
+                      file=sys.stderr)
+                return created, "ambiguous_error", rate_limit
+            print(f"create failed for {slug}: {errors}", file=sys.stderr)
+            return created, "error", rate_limit
+        disc = ((data or {}).get("createDiscussion") or {}).get("discussion")
+        if not disc:
+            print(f"unexpected create response for {slug}", file=sys.stderr)
+            return created, "error", rate_limit
+        created.append((slug, disc["url"]))
+        if on_progress:
+            on_progress(created, slug, rate_limit)
+        if len(created) % 25 == 0:
+            remaining_pts = (rate_limit or {}).get("remaining")
+            print(f"progress created {len(created)}/{len(batch)} "
+                  f"last {slug} rate_remaining {remaining_pts}")
+        if len(created) < len(batch) and delay > 0:
+            sleep(delay)
+    return created, "complete", rate_limit
 
 
 def main():
@@ -192,78 +393,132 @@ def main():
     ap.add_argument("--index-url", default=DEFAULT_INDEX_URL)
     ap.add_argument("--index-file", help="read the skill index from a local file")
     ap.add_argument("--only-slug", help="restrict the run to this slug")
-    ap.add_argument("--max-create", type=int, default=500)
-    ap.add_argument("--delay", type=float, default=1.0)
+    ap.add_argument("--max-create", type=int, default=DEFAULT_MAX_CREATE)
+    ap.add_argument("--delay", type=float, default=DEFAULT_DELAY)
+    ap.add_argument("--rate-reserve", type=int, default=DEFAULT_RATE_RESERVE,
+                    help="stop creating when GraphQL points remaining "
+                         "fall below this")
+    ap.add_argument("--max-rate-wait", type=int, default=DEFAULT_MAX_RATE_WAIT,
+                    help="honour Retry-After only up to this many seconds")
+    ap.add_argument("--progress-file",
+                    help="write a JSON progress checkpoint to this path")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--token-stdin", action="store_true")
     args = ap.parse_args()
+
+    args.max_create, args.delay, notes = clamp_pacing(args.max_create, args.delay)
+    for note in notes:
+        print(note)
+    print(f"pacing max_create {args.max_create} delay {args.delay}s "
+          f"rate_reserve {args.rate_reserve}")
 
     token = sys.stdin.read().strip() if args.token_stdin else os.environ.get("GITHUB_TOKEN", "")
     if not token and not args.dry_run:
         print("no token: set GITHUB_TOKEN or pass --token-stdin", file=sys.stderr)
         return 1
 
+    started = datetime.datetime.now(datetime.timezone.utc)
+    progress = {
+        "status": "running",
+        "started_at": started.isoformat().replace("+00:00", "Z"),
+        "updated_at": None,
+        "index_total": None,
+        "existing_before": None,
+        "missing_before": None,
+        "created_this_run": 0,
+        "last_slug": None,
+        "remaining_after": None,
+        "batches_remaining_estimate": None,
+        "rate_limit": None,
+        "only_slug": args.only_slug,
+        "dry_run": args.dry_run,
+    }
+
+    def checkpoint(status=None, created=None, last_slug=None, rate_limit=None):
+        if status:
+            progress["status"] = status
+        if created is not None:
+            progress["created_this_run"] = len(created)
+            if progress["missing_before"] is not None:
+                progress["remaining_after"] = progress["missing_before"] - len(created)
+                if args.max_create > 0:
+                    progress["batches_remaining_estimate"] = -(
+                        -progress["remaining_after"] // args.max_create)
+        if last_slug:
+            progress["last_slug"] = last_slug
+        if rate_limit:
+            progress["rate_limit"] = rate_limit
+        progress["updated_at"] = datetime.datetime.now(
+            datetime.timezone.utc).isoformat().replace("+00:00", "Z")
+        write_progress(args.progress_file, progress)
+
     try:
         index_skills = fetch_index_skills(args)
-    except Exception as e:  # index fetch is a hard prerequisite
+    except Exception as e:
         print(f"cannot fetch skill index: {e}", file=sys.stderr)
+        checkpoint(status="error")
         return 1
+    index_skills, dup_slugs = dedupe_index(index_skills)
+    if dup_slugs:
+        print(f"index contained {dup_slugs} duplicate slugs; deduped")
+    progress["index_total"] = len(index_skills)
     print(f"index skills {len(index_skills)}")
 
     if args.only_slug:
         index_skills = [s for s in index_skills if s["slug"] == args.only_slug]
         if not index_skills:
             print(f"slug {args.only_slug!r} not in index", file=sys.stderr)
+            checkpoint(status="error")
             return 2
 
     if args.dry_run and not token:
-        # Offline plan: without a token we cannot list discussions, so
-        # report the full index as the upper bound.
         print(f"dry-run (no token): would check {len(index_skills)} skills against discussions")
+        checkpoint(status="dry_run")
         return 0
 
     client = GraphQLClient(token)
-    repo_id, category_id, existing = list_existing(client)
-    print(f"existing star discussions {len(existing)}")
+    try:
+        repo_id, category_id, existing, meta = list_existing(
+            client, max_rate_wait=args.max_rate_wait)
+    except SystemExit as e:
+        checkpoint(status="rate_limited" if e.code == 0 else "error")
+        raise
+    progress["existing_before"] = len(existing)
+    print(f"existing star discussions {len(existing)} "
+          f"(total discussions {meta['total_discussions']}, "
+          f"duplicate titles {meta['duplicate_titles']}, "
+          f"listing pages {meta['pages']}, rate_limit {meta['rate_limit']})")
 
     missing = compute_missing(index_skills, existing)
+    progress["missing_before"] = len(missing)
     print(f"missing {len(missing)}")
+    checkpoint(rate_limit=meta["rate_limit"])
 
     if args.dry_run:
         for skill in missing[: args.max_create]:
             print(f"would create {discussion_title(skill['slug'])}")
         print(f"would create {min(len(missing), args.max_create)} of {len(missing)} missing")
+        checkpoint(status="dry_run", created=[])
         return 0
 
-    created = []
-    for skill in missing[: args.max_create]:
-        slug = skill["slug"]
-        variables = {"input": {
-            "repositoryId": repo_id,
-            "categoryId": category_id,
-            "title": discussion_title(slug),
-            "body": discussion_body(slug, skill.get("description"), skill.get("url")),
-        }}
-        data, errors, status = client.request(CREATE_MUTATION, variables)
-        if errors:
-            if is_rate_limit_error(status, errors):
-                print(f"rate-limited while creating {slug}; stopping with partial progress")
-                break
-            print(f"create failed for {slug}: {errors}", file=sys.stderr)
-            return 1
-        disc = ((data or {}).get("createDiscussion") or {}).get("discussion")
-        if not disc:
-            print(f"unexpected create response for {slug}", file=sys.stderr)
-            return 1
-        created.append((slug, disc["url"]))
-        if len(created) < min(len(missing), args.max_create) and args.delay > 0:
-            time.sleep(args.delay)
+    def on_progress(created, slug, rate_limit):
+        checkpoint(created=created, last_slug=slug, rate_limit=rate_limit)
 
-    print(f"created {len(created)}")
+    created, status, rate_limit = create_missing(
+        client, repo_id, category_id, missing, args.max_create, args.delay,
+        max_rate_wait=args.max_rate_wait, rate_reserve=args.rate_reserve,
+        rate_limit=meta["rate_limit"], on_progress=on_progress)
+
+    if status == "complete":
+        final_status = "complete" if len(missing) <= len(created) else "batch_complete"
+    else:
+        final_status = status
+    checkpoint(status=final_status, created=created, rate_limit=rate_limit)
+    print(f"created {len(created)} status {status}")
     for slug, url in created[:10]:
         print(f"  {slug} -> {url}")
     print(f"remaining {len(missing) - len(created)}")
-    return 0
+    return 1 if status == "error" else 0
 
 
 if __name__ == "__main__":
