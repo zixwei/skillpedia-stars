@@ -95,5 +95,190 @@ class SyncHelpersTest(unittest.TestCase):
         self.assertFalse(sync_discussions.is_rate_limit_error(500, []))
 
 
+
+
+class FakeClient:
+    """Scripted GraphQL client: each request pops one response tuple."""
+
+    def __init__(self, responses):
+        self.responses = list(responses)
+        self.calls = []
+
+    def request(self, query, variables=None):
+        self.calls.append((query, variables))
+        return self.responses.pop(0)
+
+
+def listing_page(titles, has_next=False, cursor=None, remaining=4999):
+    return ({
+        "rateLimit": {"limit": 5000, "cost": 1, "remaining": remaining,
+                      "resetAt": "2026-12-17T13:00:00Z"},
+        "repository": {
+            "id": "R_1",
+            "discussionCategories": {"nodes": [{"id": "DIC_1", "slug": "stars"}]},
+            "discussions": {
+                "totalCount": len(titles),
+                "pageInfo": {"hasNextPage": has_next, "endCursor": cursor},
+                "nodes": [{"number": i + 1, "title": t}
+                          for i, t in enumerate(titles)],
+            },
+        },
+    }, [], 200, {})
+
+
+def created_ok(number=99, remaining=4990):
+    return ({
+        "rateLimit": {"limit": 5000, "cost": 1, "remaining": remaining,
+                      "resetAt": "2026-12-17T13:00:00Z"},
+        "createDiscussion": {"discussion": {
+            "number": number,
+            "url": f"https://github.com/zixwei/skillpedia-stars/discussions/{number}",
+        }},
+    }, [], 200, {})
+
+
+class BackfillPacingTest(unittest.TestCase):
+    def test_clamp_pacing_hard_caps(self):
+        self.assertEqual(sync_discussions.clamp_pacing(200, 2.0), (200, 2.0, []))
+        max_create, delay, notes = sync_discussions.clamp_pacing(20000, 0)
+        self.assertEqual(max_create, sync_discussions.HARD_MAX_CREATE)
+        self.assertEqual(delay, sync_discussions.MIN_DELAY)
+        self.assertEqual(len(notes), 2)
+        self.assertEqual(sync_discussions.clamp_pacing(-5, 2.0)[0], 0)
+
+    def test_dedupe_index_first_wins(self):
+        index = [{"slug": "a", "description": "1"}, {"slug": "b"},
+                 {"slug": "a", "description": "2"}]
+        skills, dups = sync_discussions.dedupe_index(index)
+        self.assertEqual([s["slug"] for s in skills], ["a", "b"])
+        self.assertEqual(skills[0]["description"], "1")
+        self.assertEqual(dups, 1)
+
+    def test_parse_retry_after(self):
+        self.assertEqual(sync_discussions.parse_retry_after({"retry-after": "30"}), 30)
+        self.assertIsNone(sync_discussions.parse_retry_after({}))
+        self.assertIsNone(sync_discussions.parse_retry_after({"retry-after": "junk"}))
+        now = datetime.datetime(2026, 12, 17, 12, 0, 0,
+                                tzinfo=datetime.timezone.utc)
+        self.assertEqual(
+            sync_discussions.parse_retry_after(
+                {"retry-after": "Thu, 17 Dec 2026 12:01:00 GMT"}, now=now), 60)
+
+    def test_backoff_delay_exponential_capped(self):
+        self.assertEqual(sync_discussions.backoff_delay(0), 5.0)
+        self.assertEqual(sync_discussions.backoff_delay(1), 10.0)
+        self.assertEqual(sync_discussions.backoff_delay(10), 60.0)
+
+
+class BackfillListingTest(unittest.TestCase):
+    def test_listing_retries_transient_then_succeeds(self):
+        client = FakeClient([
+            (None, [{"message": "boom"}], 502, {}),
+            listing_page(["star:a", "star:a", "other"]),
+        ])
+        sleeps = []
+        repo_id, cat_id, existing, meta = sync_discussions.list_existing(
+            client, sleep=sleeps.append)
+        self.assertEqual((repo_id, cat_id), ("R_1", "DIC_1"))
+        self.assertEqual(existing, {"a"})
+        self.assertEqual(meta["duplicate_titles"], 1)
+        self.assertEqual(len(sleeps), 1)
+
+    def test_listing_rate_limit_long_retry_after_creates_nothing(self):
+        client = FakeClient([
+            (None, [{"type": "RATE_LIMITED"}], 403, {"retry-after": "3600"}),
+        ])
+        with self.assertRaises(SystemExit) as cm:
+            sync_discussions.list_existing(client, sleep=lambda s: None)
+        self.assertEqual(cm.exception.code, 0)
+
+    def test_listing_rate_limit_short_retry_after_waits(self):
+        client = FakeClient([
+            (None, [{"type": "RATE_LIMITED"}], 429, {"retry-after": "7"}),
+            listing_page(["star:b"]),
+        ])
+        sleeps = []
+        _, _, existing, _ = sync_discussions.list_existing(
+            client, sleep=sleeps.append)
+        self.assertEqual(existing, {"b"})
+        self.assertEqual(sleeps, [7])
+
+
+class BackfillCreateTest(unittest.TestCase):
+    def missing(self, *slugs):
+        return [{"slug": s, "description": "d", "url": None} for s in slugs]
+
+    def test_create_batch_and_progress_callback(self):
+        client = FakeClient([created_ok(1), created_ok(2)])
+        progress = []
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a", "b", "c"),
+            max_create=2, delay=0, sleep=lambda s: None,
+            on_progress=lambda c, slug, rl: progress.append((len(c), slug)))
+        self.assertEqual(status, "complete")
+        self.assertEqual([s for s, _ in created], ["a", "b"])
+        self.assertEqual(progress, [(1, "a"), (2, "b")])
+
+    def test_create_rate_limit_short_wait_then_success(self):
+        client = FakeClient([
+            (None, [{"type": "RATE_LIMITED"}], 403, {"retry-after": "3"}),
+            created_ok(1),
+        ])
+        sleeps = []
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a"),
+            max_create=1, delay=0, sleep=sleeps.append)
+        self.assertEqual(status, "complete")
+        self.assertEqual(len(created), 1)
+        self.assertEqual(sleeps, [3])
+
+    def test_create_rate_limit_long_wait_stops_partial(self):
+        client = FakeClient([
+            created_ok(1),
+            (None, [{"type": "RATE_LIMITED"}], 403, {"retry-after": "3600"}),
+        ])
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a", "b"),
+            max_create=2, delay=0, sleep=lambda s: None)
+        self.assertEqual(status, "rate_limited")
+        self.assertEqual([s for s, _ in created], ["a"])
+
+    def test_create_ambiguous_failure_never_retried(self):
+        client = FakeClient([
+            (None, [{"message": "network error: reset"}], 0, {}),
+            created_ok(1),  # must stay unused
+        ])
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a"),
+            max_create=1, delay=0, sleep=lambda s: None)
+        self.assertEqual(status, "ambiguous_error")
+        self.assertEqual(created, [])
+        self.assertEqual(len(client.calls), 1)
+
+    def test_create_stops_at_rate_reserve(self):
+        client = FakeClient([created_ok(1)])
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a"),
+            max_create=1, delay=0, sleep=lambda s: None,
+            rate_reserve=300,
+            rate_limit={"remaining": 299, "resetAt": "2026-12-17T13:00:00Z"})
+        self.assertEqual(status, "rate_limited")
+        self.assertEqual(created, [])
+        self.assertEqual(client.calls, [])
+
+
+class ProgressFileTest(unittest.TestCase):
+    def test_write_progress_atomic_roundtrip(self):
+        import json
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "progress.json")
+            sync_discussions.write_progress(path, {"status": "batch_complete",
+                                                   "created_this_run": 200})
+            with open(path, encoding="utf-8") as f:
+                self.assertEqual(json.load(f)["created_this_run"], 200)
+            self.assertFalse(os.path.exists(path + ".tmp"))
+
 if __name__ == "__main__":
     unittest.main()
