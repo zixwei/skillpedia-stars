@@ -87,7 +87,16 @@ class SyncHelpersTest(unittest.TestCase):
         self.assertTrue(long_body.split("\n")[0].endswith("..."))
 
     def test_is_rate_limit_error(self):
-        self.assertTrue(sync_discussions.is_rate_limit_error(403, []))
+        # Bare/permission 403 is NOT a rate limit (F2).
+        self.assertFalse(sync_discussions.is_rate_limit_error(403, []))
+        self.assertFalse(sync_discussions.is_rate_limit_error(
+            403, [{"message": "Resource not accessible by integration"}]))
+        self.assertTrue(sync_discussions.is_rate_limit_error(
+            403, [], {"retry-after": "60"}))
+        self.assertTrue(sync_discussions.is_rate_limit_error(
+            403, [], {"x-ratelimit-remaining": "0"}))
+        self.assertTrue(sync_discussions.is_rate_limit_error(
+            403, [{"message": "You have exceeded a secondary rate limit"}]))
         self.assertTrue(sync_discussions.is_rate_limit_error(429, []))
         self.assertTrue(sync_discussions.is_rate_limit_error(200, [{"type": "RATE_LIMITED"}]))
         self.assertTrue(sync_discussions.is_rate_limit_error(200, [{"message": "API rate limit exceeded"}]))
@@ -126,10 +135,9 @@ def listing_page(titles, has_next=False, cursor=None, remaining=4999):
     }, [], 200, {})
 
 
-def created_ok(number=99, remaining=4990):
+def created_ok(number=99):
+    # Mutation responses carry no rateLimit field in production.
     return ({
-        "rateLimit": {"limit": 5000, "cost": 1, "remaining": remaining,
-                      "resetAt": "2026-12-17T13:00:00Z"},
         "createDiscussion": {"discussion": {
             "number": number,
             "url": f"https://github.com/zixwei/skillpedia-stars/discussions/{number}",
@@ -346,6 +354,90 @@ class MutationShapeTest(unittest.TestCase):
         # every create fail validation (caught by the 1-slug dispatch).
         self.assertNotIn("rateLimit", sync_discussions.CREATE_MUTATION)
         self.assertIn("rateLimit", sync_discussions.INITIAL_QUERY)
+
+
+class FailFixRegressionTest(unittest.TestCase):
+    def missing(self, *slugs):
+        return [{"slug": s, "description": "d", "url": None} for s in slugs]
+
+    def test_f1_validation_error_mid_batch_continues(self):
+        client = FakeClient([
+            (None, [{"message": "Title is too long"}], 200, {}),
+            created_ok(1), created_ok(2)])
+        failures = []
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("bad", "good1", "good2"),
+            max_create=3, delay=0, sleep=lambda s: None, failures=failures)
+        self.assertEqual([s for s, _ in created], ["good1", "good2"])
+        self.assertEqual(status, "complete_with_failures")
+        self.assertEqual([f["slug"] for f in failures], ["bad"])
+
+    def test_f1_422_and_no_node_continue(self):
+        client = FakeClient([
+            (None, [{"message": "unprocessable"}], 422, {}),
+            ({"createDiscussion": {"discussion": None}}, [], 200, {}),
+            created_ok(3)])
+        failures = []
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("bad", "empty", "good"),
+            max_create=3, delay=0, sleep=lambda s: None, failures=failures)
+        self.assertEqual([s for s, _ in created], ["good"])
+        self.assertEqual([f["slug"] for f in failures], ["bad", "empty"])
+
+    def test_f2_permission_403_listing_raises_not_exit0(self):
+        client = FakeClient([
+            (None, [{"message": "Resource not accessible by integration"}],
+             403, {})])
+        with self.assertRaises(sync_discussions.PermissionDeniedError):
+            sync_discussions.list_existing(client, sleep=lambda s: None)
+
+    def test_f2_permission_403_create_stops_permission_denied(self):
+        client = FakeClient([
+            (None, [{"message": "Resource not accessible by integration"}],
+             403, {}), created_ok(1)])
+        created, status, _ = sync_discussions.create_missing(
+            client, "R_1", "DIC_1", self.missing("a", "b"),
+            max_create=2, delay=0, sleep=lambda s: None)
+        self.assertEqual(status, "permission_denied")
+        self.assertEqual(created, [])
+        self.assertEqual(len(client.calls), 1)
+
+    def test_r2_reserve_refresh_every_25(self):
+        responses = [created_ok(i) for i in range(25)]
+        responses.append(({"rateLimit": {"remaining": 100,
+            "resetAt": "2026-12-17T13:00:00Z"}}, [], 200, {}))
+        client = FakeClient(responses)
+        created, status, rl = sync_discussions.create_missing(
+            client, "R_1", "DIC_1",
+            self.missing(*[f"s{i}" for i in range(50)]),
+            max_create=50, delay=0, sleep=lambda s: None,
+            rate_reserve=300, rate_limit={"remaining": 350})
+        self.assertEqual(len(created), 25)
+        self.assertEqual(status, "rate_limited")
+        self.assertEqual(rl["remaining"], 100)
+
+    def test_r1_count_200_rate_limited_retries(self):
+        import io, json as _json
+        bodies = [
+            _json.dumps({"errors": [{"type": "RATE_LIMITED",
+                                     "message": "API rate limit exceeded"}]}),
+            _json.dumps({"data": {"ok": True}})]
+        class Resp:
+            status = 200
+            headers = {}
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return bodies.pop(0).encode()
+        orig = count_stars.urllib.request.urlopen
+        count_stars.urllib.request.urlopen = lambda req, timeout=60: Resp()
+        sleeps = []
+        try:
+            data = count_stars.gql("tok", "q", {}, sleep=sleeps.append)
+        finally:
+            count_stars.urllib.request.urlopen = orig
+        self.assertEqual(data, {"ok": True})
+        self.assertEqual(len(sleeps), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
