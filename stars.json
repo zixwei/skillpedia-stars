@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T22:03:48.175405Z",
- "count": 6256,
+ "generated_at": "2026-12-19T05:19:06.294967Z",
+ "count": 6706,
  "stars": {
   "00-andruia-consultant": {
    "stars": 0,
@@ -31276,6 +31276,2256 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6259",
    "number": 6259
+  },
+  "design-md-x.ai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6260",
+   "number": 6260
+  },
+  "design-md-ysl": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6261",
+   "number": 6261
+  },
+  "design-md-zapier": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6262",
+   "number": 6262
+  },
+  "design-meal-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6263",
+   "number": 6263
+  },
+  "design-meal-prep-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6264",
+   "number": 6264
+  },
+  "design-mental-skills-training": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6265",
+   "number": 6265
+  },
+  "design-menu-planning": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6266",
+   "number": 6266
+  },
+  "design-mfa-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6267",
+   "number": 6267
+  },
+  "design-microlearning-module": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6268",
+   "number": 6268
+  },
+  "design-microservices": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6269",
+   "number": 6269
+  },
+  "design-mirror": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6270",
+   "number": 6270
+  },
+  "design-mixing-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6271",
+   "number": 6271
+  },
+  "design-ml-pipeline": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6272",
+   "number": 6272
+  },
+  "design-ml-project-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6273",
+   "number": 6273
+  },
+  "design-mobile-privacy-controls": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6274",
+   "number": 6274
+  },
+  "design-mobile-project-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6275",
+   "number": 6275
+  },
+  "design-model-based-reinforcement-learning": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6276",
+   "number": 6276
+  },
+  "design-model-risk-management-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6277",
+   "number": 6277
+  },
+  "design-monorepo-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6278",
+   "number": 6278
+  },
+  "design-morning-routine": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6279",
+   "number": 6279
+  },
+  "design-motion-principles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6280",
+   "number": 6280
+  },
+  "design-multi-cat-household-setup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6281",
+   "number": 6281
+  },
+  "design-multi-pet-introduction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6282",
+   "number": 6282
+  },
+  "design-multi-region-architecture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6283",
+   "number": 6283
+  },
+  "design-naming-convention": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6284",
+   "number": 6284
+  },
+  "design-navigation-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6285",
+   "number": 6285
+  },
+  "design-negotiation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6286",
+   "number": 6286
+  },
+  "design-network-segmentation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6287",
+   "number": 6287
+  },
+  "design-nominating-governance-committee-charter": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6288",
+   "number": 6288
+  },
+  "design-nonprofit-board-governance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6289",
+   "number": 6289
+  },
+  "design-north-star-metric": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6290",
+   "number": 6290
+  },
+  "design-numerical-simulation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6291",
+   "number": 6291
+  },
+  "design-observational-campaign": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6292",
+   "number": 6292
+  },
+  "design-offline-first": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6293",
+   "number": 6293
+  },
+  "design-oil-painting-process": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6294",
+   "number": 6294
+  },
+  "design-okr-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6295",
+   "number": 6295
+  },
+  "design-onboarding-flow": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6296",
+   "number": 6296
+  },
+  "design-online-course": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6297",
+   "number": 6297
+  },
+  "design-operational-checklist": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6298",
+   "number": 6298
+  },
+  "design-operational-risk-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6299",
+   "number": 6299
+  },
+  "design-opponent-scouting-report": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6300",
+   "number": 6300
+  },
+  "design-optical-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6301",
+   "number": 6301
+  },
+  "design-optical-systems": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6302",
+   "number": 6302
+  },
+  "design-optimization-problem": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6303",
+   "number": 6303
+  },
+  "design-oracle-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6304",
+   "number": 6304
+  },
+  "design-orchestral-arrangement": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6305",
+   "number": 6305
+  },
+  "design-orchestration": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6306",
+   "number": 6306
+  },
+  "design-organizational-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6307",
+   "number": 6307
+  },
+  "design-os-apply-prompt-mode": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6308",
+   "number": 6308
+  },
+  "design-os-canvas-effect": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6309",
+   "number": 6309
+  },
+  "design-os-chart-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6310",
+   "number": 6310
+  },
+  "design-os-check-consistency": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6311",
+   "number": 6311
+  },
+  "design-os-color-decision": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6312",
+   "number": 6312
+  },
+  "design-os-daily": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6313",
+   "number": 6313
+  },
+  "design-os-deliver": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6314",
+   "number": 6314
+  },
+  "design-os-designmd-emit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6315",
+   "number": 6315
+  },
+  "design-os-diagram-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6316",
+   "number": 6316
+  },
+  "design-os-figma-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6317",
+   "number": 6317
+  },
+  "design-os-gflow-flight": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6318",
+   "number": 6318
+  },
+  "design-os-gsap-motion": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6319",
+   "number": 6319
+  },
+  "design-os-native-ios-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6320",
+   "number": 6320
+  },
+  "design-os-native-ipados-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6321",
+   "number": 6321
+  },
+  "design-os-native-macos-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6322",
+   "number": 6322
+  },
+  "design-os-onboard": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6323",
+   "number": 6323
+  },
+  "design-os-pick-persona": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6324",
+   "number": 6324
+  },
+  "design-os-score-taste": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6325",
+   "number": 6325
+  },
+  "design-os-scroll-cinema": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6326",
+   "number": 6326
+  },
+  "design-os-shader-gradient": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6327",
+   "number": 6327
+  },
+  "design-os-studio": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6328",
+   "number": 6328
+  },
+  "design-os-token-model": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6329",
+   "number": 6329
+  },
+  "design-os-verify-canvas": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6330",
+   "number": 6330
+  },
+  "design-outfit-formula": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6331",
+   "number": 6331
+  },
+  "design-overlay": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6332",
+   "number": 6332
+  },
+  "design-owned-paid-earned-channel-mix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6333",
+   "number": 6333
+  },
+  "design-packing-list-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6334",
+   "number": 6334
+  },
+  "design-pagination-pattern": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6335",
+   "number": 6335
+  },
+  "design-parallel-agent-fan-out": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6336",
+   "number": 6336
+  },
+  "design-patent-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6337",
+   "number": 6337
+  },
+  "design-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6338",
+   "number": 6338
+  },
+  "design-patterns-pro": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6339",
+   "number": 6339
+  },
+  "design-pcr-experiment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6340",
+   "number": 6340
+  },
+  "design-performance-review-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6341",
+   "number": 6341
+  },
+  "design-perinatal-mental-health-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6342",
+   "number": 6342
+  },
+  "design-personal-knowledge-management": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6343",
+   "number": 6343
+  },
+  "design-personal-slack-reserve": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6344",
+   "number": 6344
+  },
+  "design-personal-style-guide": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6345",
+   "number": 6345
+  },
+  "design-pet-nutrition-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6346",
+   "number": 6346
+  },
+  "design-philosophy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6347",
+   "number": 6347
+  },
+  "design-photo-retouching-workflow": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6348",
+   "number": 6348
+  },
+  "design-photography-shot-list": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6349",
+   "number": 6349
+  },
+  "design-planting-calendar": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6350",
+   "number": 6350
+  },
+  "design-platform-engineering-model": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6351",
+   "number": 6351
+  },
+  "design-plyometric-training-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6352",
+   "number": 6352
+  },
+  "design-points-miles-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6353",
+   "number": 6353
+  },
+  "design-poison-pill-provision": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6354",
+   "number": 6354
+  },
+  "design-policy-management-lifecycle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6355",
+   "number": 6355
+  },
+  "design-political-activity-disclosure-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6356",
+   "number": 6356
+  },
+  "design-portfolio-allocation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6357",
+   "number": 6357
+  },
+  "design-portfolio-stress-test": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6358",
+   "number": 6358
+  },
+  "design-portrait-session": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6359",
+   "number": 6359
+  },
+  "design-positional-play-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6360",
+   "number": 6360
+  },
+  "design-postpartum-recovery-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6361",
+   "number": 6361
+  },
+  "design-ppc-campaign": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6362",
+   "number": 6362
+  },
+  "design-practice-routine": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6363",
+   "number": 6363
+  },
+  "design-pre-competition-nutrition": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6364",
+   "number": 6364
+  },
+  "design-preeclampsia-prevention-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6365",
+   "number": 6365
+  },
+  "design-preferences": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6366",
+   "number": 6366
+  },
+  "design-pregnancy-complication-action-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6367",
+   "number": 6367
+  },
+  "design-pregnancy-nutrition-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6368",
+   "number": 6368
+  },
+  "design-pregnancy-sleep-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6369",
+   "number": 6369
+  },
+  "design-prenatal-exercise-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6370",
+   "number": 6370
+  },
+  "design-prenatal-genetic-screening-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6371",
+   "number": 6371
+  },
+  "design-prenatal-supplementation-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6372",
+   "number": 6372
+  },
+  "design-prenatal-visit-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6373",
+   "number": 6373
+  },
+  "design-presentation-deck": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6374",
+   "number": 6374
+  },
+  "design-presentation-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6375",
+   "number": 6375
+  },
+  "design-preterm-labor-prevention-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6376",
+   "number": 6376
+  },
+  "design-preventive-maintenance-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6377",
+   "number": 6377
+  },
+  "design-pricing-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6378",
+   "number": 6378
+  },
+  "design-principles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6379",
+   "number": 6379
+  },
+  "design-private-customer-community": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6380",
+   "number": 6380
+  },
+  "design-product-photography": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6381",
+   "number": 6381
+  },
+  "design-product-portfolio-roles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6382",
+   "number": 6382
+  },
+  "design-production-mix-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6383",
+   "number": 6383
+  },
+  "design-production-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6384",
+   "number": 6384
+  },
+  "design-professional-dress-code-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6385",
+   "number": 6385
+  },
+  "design-promotional-campaign": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6386",
+   "number": 6386
+  },
+  "design-prompt": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6387",
+   "number": 6387
+  },
+  "design-prompt-injection-defense": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6388",
+   "number": 6388
+  },
+  "design-prompt-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6389",
+   "number": 6389
+  },
+  "design-proof-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6390",
+   "number": 6390
+  },
+  "design-proxy-access-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6391",
+   "number": 6391
+  },
+  "design-psychological-recovery-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6392",
+   "number": 6392
+  },
+  "design-qa": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6393",
+   "number": 6393
+  },
+  "design-qa-checklist": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6394",
+   "number": 6394
+  },
+  "design-qa-lint-a11y": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6395",
+   "number": 6395
+  },
+  "design-qa-rendered-gate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6396",
+   "number": 6396
+  },
+  "design-raci-matrix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6397",
+   "number": 6397
+  },
+  "design-rag-pipeline": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6398",
+   "number": 6398
+  },
+  "design-rag-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6399",
+   "number": 6399
+  },
+  "design-raised-bed-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6400",
+   "number": 6400
+  },
+  "design-rationale": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6401",
+   "number": 6401
+  },
+  "design-reading-habit-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6402",
+   "number": 6402
+  },
+  "design-real-estate-development-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6403",
+   "number": 6403
+  },
+  "design-real-estate-due-diligence": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6404",
+   "number": 6404
+  },
+  "design-real-estate-photography-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6405",
+   "number": 6405
+  },
+  "design-rebalancing-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6406",
+   "number": 6406
+  },
+  "design-recording-session": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6407",
+   "number": 6407
+  },
+  "design-recovery-nutrition-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6408",
+   "number": 6408
+  },
+  "design-recovery-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6409",
+   "number": 6409
+  },
+  "design-reference-galleries": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6410",
+   "number": 6410
+  },
+  "design-referral-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6411",
+   "number": 6411
+  },
+  "design-relationship-tiering-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6412",
+   "number": 6412
+  },
+  "design-remote-work-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6413",
+   "number": 6413
+  },
+  "design-renewable-energy-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6414",
+   "number": 6414
+  },
+  "design-renovation-project-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6415",
+   "number": 6415
+  },
+  "design-repository-layout": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6416",
+   "number": 6416
+  },
+  "design-research-methodology": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6417",
+   "number": 6417
+  },
+  "design-research-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6418",
+   "number": 6418
+  },
+  "design-resilience-building-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6419",
+   "number": 6419
+  },
+  "design-restful-api": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6420",
+   "number": 6420
+  },
+  "design-return-to-play-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6421",
+   "number": 6421
+  },
+  "design-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6422",
+   "number": 6422
+  },
+  "design-review-nielsen-heuristics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6423",
+   "number": 6423
+  },
+  "design-review-package": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6424",
+   "number": 6424
+  },
+  "design-review-process": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6425",
+   "number": 6425
+  },
+  "design-review-stub-pointer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6426",
+   "number": 6426
+  },
+  "design-reward-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6427",
+   "number": 6427
+  },
+  "design-rhythm-pattern-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6428",
+   "number": 6428
+  },
+  "design-risk-appetite-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6429",
+   "number": 6429
+  },
+  "design-risk-parity-portfolio": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6430",
+   "number": 6430
+  },
+  "design-risk-register": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6431",
+   "number": 6431
+  },
+  "design-rubric": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6432",
+   "number": 6432
+  },
+  "design-safety-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6433",
+   "number": 6433
+  },
+  "design-sample-pack-workflow": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6434",
+   "number": 6434
+  },
+  "design-sanctions-compliance-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6435",
+   "number": 6435
+  },
+  "design-scene-lighting-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6436",
+   "number": 6436
+  },
+  "design-screen-time-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6437",
+   "number": 6437
+  },
+  "design-screen-transitions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6438",
+   "number": 6438
+  },
+  "design-screens": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6439",
+   "number": 6439
+  },
+  "design-search-ux": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6440",
+   "number": 6440
+  },
+  "design-secure-sdlc": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6441",
+   "number": 6441
+  },
+  "design-security-logging": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6442",
+   "number": 6442
+  },
+  "design-seismic-hazard-assessment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6443",
+   "number": 6443
+  },
+  "design-serverless-cost-protection": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6444",
+   "number": 6444
+  },
+  "design-serverless-observability": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6445",
+   "number": 6445
+  },
+  "design-session-management": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6446",
+   "number": 6446
+  },
+  "design-set-piece-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6447",
+   "number": 6447
+  },
+  "design-severance-package": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6448",
+   "number": 6448
+  },
+  "design-signal-chain": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6449",
+   "number": 6449
+  },
+  "design-sketchbook-practice": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6450",
+   "number": 6450
+  },
+  "design-sleep-hygiene-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6451",
+   "number": 6451
+  },
+  "design-sleep-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6452",
+   "number": 6452
+  },
+  "design-slides": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6453",
+   "number": 6453
+  },
+  "design-slo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6454",
+   "number": 6454
+  },
+  "design-slo-sla-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6455",
+   "number": 6455
+  },
+  "design-smart-home-automation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6456",
+   "number": 6456
+  },
+  "design-social-account-matrix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6457",
+   "number": 6457
+  },
+  "design-social-influence-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6458",
+   "number": 6458
+  },
+  "design-social-media-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6459",
+   "number": 6459
+  },
+  "design-song-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6460",
+   "number": 6460
+  },
+  "design-sound-design-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6461",
+   "number": 6461
+  },
+  "design-sound-mix-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6462",
+   "number": 6462
+  },
+  "design-sourdough-process": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6463",
+   "number": 6463
+  },
+  "design-space": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6464",
+   "number": 6464
+  },
+  "design-space-explore": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6465",
+   "number": 6465
+  },
+  "design-spaced-repetition": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6466",
+   "number": 6466
+  },
+  "design-spaced-repetition-deck": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6467",
+   "number": 6467
+  },
+  "design-spacing-and-layout-scale": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6468",
+   "number": 6468
+  },
+  "design-spatial": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6469",
+   "number": 6469
+  },
+  "design-speak-up-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6470",
+   "number": 6470
+  },
+  "design-special-committee-process": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6471",
+   "number": 6471
+  },
+  "design-spectroscopic-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6472",
+   "number": 6472
+  },
+  "design-spells": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6473",
+   "number": 6473
+  },
+  "design-sport-strength-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6474",
+   "number": 6474
+  },
+  "design-sports-nutrition-periodization": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6475",
+   "number": 6475
+  },
+  "design-sports-nutrition-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6476",
+   "number": 6476
+  },
+  "design-sprint-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6477",
+   "number": 6477
+  },
+  "design-stage-presence": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6478",
+   "number": 6478
+  },
+  "design-stakeholder-coalition": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6479",
+   "number": 6479
+  },
+  "design-stereo-field": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6480",
+   "number": 6480
+  },
+  "design-storage-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6481",
+   "number": 6481
+  },
+  "design-story-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6482",
+   "number": 6482
+  },
+  "design-strategy-kernel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6483",
+   "number": 6483
+  },
+  "design-strength-training-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6484",
+   "number": 6484
+  },
+  "design-stress-management-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6485",
+   "number": 6485
+  },
+  "design-studio-lighting-setup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6486",
+   "number": 6486
+  },
+  "design-subagent-output-contracts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6487",
+   "number": 6487
+  },
+  "design-supply-chain-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6488",
+   "number": 6488
+  },
+  "design-sustainability-audit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6489",
+   "number": 6489
+  },
+  "design-sustainable-fashion-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6490",
+   "number": 6490
+  },
+  "design-synthesis-route": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6491",
+   "number": 6491
+  },
+  "design-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6492",
+   "number": 6492
+  },
+  "design-system-adoption": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6493",
+   "number": 6493
+  },
+  "design-system-architecture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6494",
+   "number": 6494
+  },
+  "design-system-artboard": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6495",
+   "number": 6495
+  },
+  "design-system-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6496",
+   "number": 6496
+  },
+  "design-system-governance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6497",
+   "number": 6497
+  },
+  "design-system-importer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6498",
+   "number": 6498
+  },
+  "design-system-local-files": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6499",
+   "number": 6499
+  },
+  "design-system-markdown-html": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6500",
+   "number": 6500
+  },
+  "design-system-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6501",
+   "number": 6501
+  },
+  "design-system-rhythm": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6502",
+   "number": 6502
+  },
+  "design-system-starter": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6503",
+   "number": 6503
+  },
+  "design-system-tokens": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6504",
+   "number": 6504
+  },
+  "design-systems": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6505",
+   "number": 6505
+  },
+  "design-systems-slds-apply": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6506",
+   "number": 6506
+  },
+  "design-systems-slds-validate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6507",
+   "number": 6507
+  },
+  "design-systems-slds2-migrate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6508",
+   "number": 6508
+  },
+  "design-tactical-doctrine": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6509",
+   "number": 6509
+  },
+  "design-tapering-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6510",
+   "number": 6510
+  },
+  "design-task": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6511",
+   "number": 6511
+  },
+  "design-taste-frontend": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6512",
+   "number": 6512
+  },
+  "design-tax-loss-harvesting-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6513",
+   "number": 6513
+  },
+  "design-tax-optimization-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6514",
+   "number": 6514
+  },
+  "design-team-cohesion-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6515",
+   "number": 6515
+  },
+  "design-team-culture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6516",
+   "number": 6516
+  },
+  "design-team-meeting-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6517",
+   "number": 6517
+  },
+  "design-team-norms": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6518",
+   "number": 6518
+  },
+  "design-technical-seo-audit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6519",
+   "number": 6519
+  },
+  "design-teen-autonomy-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6520",
+   "number": 6520
+  },
+  "design-teen-conflict-resolution": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6521",
+   "number": 6521
+  },
+  "design-terraform-project-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6522",
+   "number": 6522
+  },
+  "design-test-pyramid": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6523",
+   "number": 6523
+  },
+  "design-test-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6524",
+   "number": 6524
+  },
+  "design-text-overflow-behavior": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6525",
+   "number": 6525
+  },
+  "design-theme-guide": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6526",
+   "number": 6526
+  },
+  "design-thinking": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6527",
+   "number": 6527
+  },
+  "design-threat-model": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6528",
+   "number": 6528
+  },
+  "design-three-point-lighting": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6529",
+   "number": 6529
+  },
+  "design-tips": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6530",
+   "number": 6530
+  },
+  "design-titration-experiment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6531",
+   "number": 6531
+  },
+  "design-token": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6532",
+   "number": 6532
+  },
+  "design-token-audit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6533",
+   "number": 6533
+  },
+  "design-token-contrast": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6534",
+   "number": 6534
+  },
+  "design-token-economy-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6535",
+   "number": 6535
+  },
+  "design-token-generation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6536",
+   "number": 6536
+  },
+  "design-tokens": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6537",
+   "number": 6537
+  },
+  "design-tokens-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6538",
+   "number": 6538
+  },
+  "design-tokens-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6539",
+   "number": 6539
+  },
+  "design-tools": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6540",
+   "number": 6540
+  },
+  "design-touch-interactions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6541",
+   "number": 6541
+  },
+  "design-trademark-strategy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6542",
+   "number": 6542
+  },
+  "design-training-periodization-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6543",
+   "number": 6543
+  },
+  "design-training-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6544",
+   "number": 6544
+  },
+  "design-transition-play": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6545",
+   "number": 6545
+  },
+  "design-translation-quality-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6546",
+   "number": 6546
+  },
+  "design-travel-emergency-fund": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6547",
+   "number": 6547
+  },
+  "design-travel-recovery-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6548",
+   "number": 6548
+  },
+  "design-travel-wardrobe": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6549",
+   "number": 6549
+  },
+  "design-treasury-governance-policy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6550",
+   "number": 6550
+  },
+  "design-trip-itinerary": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6551",
+   "number": 6551
+  },
+  "design-user-journey-map": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6552",
+   "number": 6552
+  },
+  "design-user-persona": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6553",
+   "number": 6553
+  },
+  "design-ux": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6554",
+   "number": 6554
+  },
+  "design-vendor-agreement-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6555",
+   "number": 6555
+  },
+  "design-vendor-risk-assessment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6556",
+   "number": 6556
+  },
+  "design-visual-hierarchy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6557",
+   "number": 6557
+  },
+  "design-visual-style-direction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6558",
+   "number": 6558
+  },
+  "design-vocabulary-acquisition-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6559",
+   "number": 6559
+  },
+  "design-vocal-production-chain": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6560",
+   "number": 6560
+  },
+  "design-voice-of-customer-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6561",
+   "number": 6561
+  },
+  "design-wardrobe-transition-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6562",
+   "number": 6562
+  },
+  "design-waste-reduction-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6563",
+   "number": 6563
+  },
+  "design-water-conservation-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6564",
+   "number": 6564
+  },
+  "design-water-quality-assessment": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6565",
+   "number": 6565
+  },
+  "design-weekly-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6566",
+   "number": 6566
+  },
+  "design-weekly-review-process": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6567",
+   "number": 6567
+  },
+  "design-weight-cut-protocol": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6568",
+   "number": 6568
+  },
+  "design-weight-management-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6569",
+   "number": 6569
+  },
+  "design-whistleblower-bounty-compliance-program": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6570",
+   "number": 6570
+  },
+  "design-work-breakdown-structure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6571",
+   "number": 6571
+  },
+  "design-world-building-framework": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6572",
+   "number": 6572
+  },
+  "design-writing-practice-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6573",
+   "number": 6573
+  },
+  "design-zero-trust-architecture": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6574",
+   "number": 6574
+  },
+  "design-zero-waste-system": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6575",
+   "number": 6575
+  },
+  "designcraft-layout": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6576",
+   "number": 6576
+  },
+  "designer-animation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6577",
+   "number": 6577
+  },
+  "designer-diagnostics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6578",
+   "number": 6578
+  },
+  "designer-dynamics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6579",
+   "number": 6579
+  },
+  "designer-effects": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6580",
+   "number": 6580
+  },
+  "designer-lighting": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6581",
+   "number": 6581
+  },
+  "designer-offline": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6582",
+   "number": 6582
+  },
+  "designer-particles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6583",
+   "number": 6583
+  },
+  "designer-plugins": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6584",
+   "number": 6584
+  },
+  "designer-session": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6585",
+   "number": 6585
+  },
+  "designing-adversary-engagement-with-mitre-engage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6586",
+   "number": 6586
+  },
+  "designing-data-intensive-applications": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6587",
+   "number": 6587
+  },
+  "desk": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6588",
+   "number": 6588
+  },
+  "desk-journal": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6589",
+   "number": 6589
+  },
+  "desk-open": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6590",
+   "number": 6590
+  },
+  "desktop-application-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6591",
+   "number": 6591
+  },
+  "desktop-apps": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6592",
+   "number": 6592
+  },
+  "desktop-client-dev": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6593",
+   "number": 6593
+  },
+  "desktop-installer-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6594",
+   "number": 6594
+  },
+  "desktop-ipc-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6595",
+   "number": 6595
+  },
+  "deslop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6596",
+   "number": 6596
+  },
+  "deslop-shared-libs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6597",
+   "number": 6597
+  },
+  "detect-ai-slop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6598",
+   "number": 6598
+  },
+  "detect-ai-text": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6599",
+   "number": 6599
+  },
+  "detect-funding-round": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6600",
+   "number": 6600
+  },
+  "detect-ma-event": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6601",
+   "number": 6601
+  },
+  "detecting-ai-model-prompt-injection-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6602",
+   "number": 6602
+  },
+  "detecting-anomalies-in-industrial-control-systems": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6603",
+   "number": 6603
+  },
+  "detecting-anomalous-authentication-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6604",
+   "number": 6604
+  },
+  "detecting-api-enumeration-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6605",
+   "number": 6605
+  },
+  "detecting-arp-poisoning-in-network-traffic": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6606",
+   "number": 6606
+  },
+  "detecting-attacks-on-historian-servers": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6607",
+   "number": 6607
+  },
+  "detecting-attacks-on-scada-systems": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6608",
+   "number": 6608
+  },
+  "detecting-aws-cloudtrail-anomalies": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6609",
+   "number": 6609
+  },
+  "detecting-aws-credential-exposure-with-trufflehog": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6610",
+   "number": 6610
+  },
+  "detecting-aws-guardduty-findings-automation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6611",
+   "number": 6611
+  },
+  "detecting-aws-iam-privilege-escalation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6612",
+   "number": 6612
+  },
+  "detecting-azure-lateral-movement": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6613",
+   "number": 6613
+  },
+  "detecting-azure-service-principal-abuse": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6614",
+   "number": 6614
+  },
+  "detecting-azure-storage-account-misconfigurations": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6615",
+   "number": 6615
+  },
+  "detecting-beaconing-patterns-with-zeek": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6616",
+   "number": 6616
+  },
+  "detecting-bluetooth-low-energy-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6617",
+   "number": 6617
+  },
+  "detecting-broken-object-property-level-authorization": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6618",
+   "number": 6618
+  },
+  "detecting-business-email-compromise": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6619",
+   "number": 6619
+  },
+  "detecting-business-email-compromise-with-ai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6620",
+   "number": 6620
+  },
+  "detecting-cloud-threats-with-guardduty": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6621",
+   "number": 6621
+  },
+  "detecting-command-and-control-over-dns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6622",
+   "number": 6622
+  },
+  "detecting-compromised-cloud-credentials": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6623",
+   "number": 6623
+  },
+  "detecting-container-drift-at-runtime": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6624",
+   "number": 6624
+  },
+  "detecting-container-escape-attempts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6625",
+   "number": 6625
+  },
+  "detecting-container-escape-with-falco-rules": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6626",
+   "number": 6626
+  },
+  "detecting-container-runtime-threats-with-falco": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6627",
+   "number": 6627
+  },
+  "detecting-credential-dumping-techniques": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6628",
+   "number": 6628
+  },
+  "detecting-cryptomining-in-cloud": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6629",
+   "number": 6629
+  },
+  "detecting-data-and-model-poisoning": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6630",
+   "number": 6630
+  },
+  "detecting-dcsync-attack-in-active-directory": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6631",
+   "number": 6631
+  },
+  "detecting-deepfake-audio-in-vishing-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6632",
+   "number": 6632
+  },
+  "detecting-dependency-confusion": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6633",
+   "number": 6633
+  },
+  "detecting-dll-sideloading-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6634",
+   "number": 6634
+  },
+  "detecting-dnp3-protocol-anomalies": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6635",
+   "number": 6635
+  },
+  "detecting-dns-exfiltration-with-dns-query-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6636",
+   "number": 6636
+  },
+  "detecting-email-account-compromise": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6637",
+   "number": 6637
+  },
+  "detecting-email-forwarding-rules-attack": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6638",
+   "number": 6638
+  },
+  "detecting-entra-offensive-tools-in-graph-logs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6639",
+   "number": 6639
+  },
+  "detecting-evasion-techniques-in-endpoint-logs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6640",
+   "number": 6640
+  },
+  "detecting-exfiltration-over-dns-with-zeek": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6641",
+   "number": 6641
+  },
+  "detecting-fileless-attacks-on-endpoints": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6642",
+   "number": 6642
+  },
+  "detecting-fileless-malware-techniques": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6643",
+   "number": 6643
+  },
+  "detecting-golden-ticket-attacks-in-kerberos-logs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6644",
+   "number": 6644
+  },
+  "detecting-golden-ticket-forgery": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6645",
+   "number": 6645
+  },
+  "detecting-indirect-prompt-injection": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6646",
+   "number": 6646
+  },
+  "detecting-insider-data-exfiltration-via-dlp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6647",
+   "number": 6647
+  },
+  "detecting-insider-threat-behaviors": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6648",
+   "number": 6648
+  },
+  "detecting-insider-threat-with-ueba": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6649",
+   "number": 6649
+  },
+  "detecting-kerberoasting-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6650",
+   "number": 6650
+  },
+  "detecting-lateral-movement-in-network": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6651",
+   "number": 6651
+  },
+  "detecting-lateral-movement-with-splunk": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6652",
+   "number": 6652
+  },
+  "detecting-lateral-movement-with-zeek": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6653",
+   "number": 6653
+  },
+  "detecting-living-off-the-land-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6654",
+   "number": 6654
+  },
+  "detecting-living-off-the-land-with-lolbas": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6655",
+   "number": 6655
+  },
+  "detecting-malicious-npm-packages": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6656",
+   "number": 6656
+  },
+  "detecting-malicious-scheduled-tasks-with-sysmon": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6657",
+   "number": 6657
+  },
+  "detecting-mimikatz-execution-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6658",
+   "number": 6658
+  },
+  "detecting-misconfigured-azure-storage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6659",
+   "number": 6659
+  },
+  "detecting-mobile-malware-behavior": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6660",
+   "number": 6660
+  },
+  "detecting-modbus-command-injection-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6661",
+   "number": 6661
+  },
+  "detecting-modbus-protocol-anomalies": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6662",
+   "number": 6662
+  },
+  "detecting-model-extraction-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6663",
+   "number": 6663
+  },
+  "detecting-network-anomalies-with-zeek": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6664",
+   "number": 6664
+  },
+  "detecting-network-scanning-with-ids-signatures": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6665",
+   "number": 6665
+  },
+  "detecting-ntlm-relay-with-event-correlation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6666",
+   "number": 6666
+  },
+  "detecting-oauth-token-theft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6667",
+   "number": 6667
+  },
+  "detecting-pass-the-hash-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6668",
+   "number": 6668
+  },
+  "detecting-pass-the-ticket-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6669",
+   "number": 6669
+  },
+  "detecting-port-scanning-with-fail2ban": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6670",
+   "number": 6670
+  },
+  "detecting-privilege-escalation-attempts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6671",
+   "number": 6671
+  },
+  "detecting-privilege-escalation-in-kubernetes-pods": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6672",
+   "number": 6672
+  },
+  "detecting-process-hollowing-technique": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6673",
+   "number": 6673
+  },
+  "detecting-process-injection-techniques": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6674",
+   "number": 6674
+  },
+  "detecting-qr-code-phishing-with-email-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6675",
+   "number": 6675
+  },
+  "detecting-ransomware-encryption-behavior": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6676",
+   "number": 6676
+  },
+  "detecting-ransomware-precursors-in-network": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6677",
+   "number": 6677
+  },
+  "detecting-rdp-brute-force-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6678",
+   "number": 6678
+  },
+  "detecting-rootkit-activity": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6679",
+   "number": 6679
+  },
+  "detecting-s3-data-exfiltration-attempts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6680",
+   "number": 6680
+  },
+  "detecting-secure-boot-bypass": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6681",
+   "number": 6681
+  },
+  "detecting-serverless-function-injection": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6682",
+   "number": 6682
+  },
+  "detecting-service-account-abuse": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6683",
+   "number": 6683
+  },
+  "detecting-shadow-api-endpoints": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6684",
+   "number": 6684
+  },
+  "detecting-shadow-it-cloud-usage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6685",
+   "number": 6685
+  },
+  "detecting-spearphishing-with-email-gateway": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6686",
+   "number": 6686
+  },
+  "detecting-sql-injection-via-waf-logs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6687",
+   "number": 6687
+  },
+  "detecting-stuxnet-style-attacks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6688",
+   "number": 6688
+  },
+  "detecting-supply-chain-attacks-in-ci-cd": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6689",
+   "number": 6689
+  },
+  "detecting-suspicious-oauth-application-consent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6690",
+   "number": 6690
+  },
+  "detecting-suspicious-powershell-execution": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6691",
+   "number": 6691
+  },
+  "detecting-t1003-credential-dumping-with-edr": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6692",
+   "number": 6692
+  },
+  "detecting-t1055-process-injection-with-sysmon": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6693",
+   "number": 6693
+  },
+  "detecting-t1548-abuse-elevation-control-mechanism": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6694",
+   "number": 6694
+  },
+  "detecting-typosquatting-packages": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6695",
+   "number": 6695
+  },
+  "detecting-typosquatting-packages-in-npm-pypi": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6696",
+   "number": 6696
+  },
+  "detecting-wmi-persistence": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6697",
+   "number": 6697
+  },
+  "detector": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6698",
+   "number": 6698
+  },
+  "deterministic-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6699",
+   "number": 6699
+  },
+  "dev-crew": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6700",
+   "number": 6700
+  },
+  "dev-instance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6701",
+   "number": 6701
+  },
+  "dev-mem": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6702",
+   "number": 6702
+  },
+  "dev-story": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6703",
+   "number": 6703
+  },
+  "dev-to-hashnode": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6704",
+   "number": 6704
+  },
+  "devcontainer-setup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6705",
+   "number": 6705
+  },
+  "devcontainers-nix-bagelhole": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6706",
+   "number": 6706
+  },
+  "devcontainers-nix-beginwithu": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6707",
+   "number": 6707
+  },
+  "develop-entertainment-article-angles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6708",
+   "number": 6708
+  },
+  "develop-web-game": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/6709",
+   "number": 6709
   },
   "zustand-store-ts-template": {
    "stars": 0,
