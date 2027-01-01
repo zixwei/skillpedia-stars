@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T19:58:27.372016Z",
- "count": 24522,
+ "generated_at": "2027-01-01T07:03:52.294014Z",
+ "count": 24972,
  "stars": {
   "00-andruia-consultant": {
    "stars": 0,
@@ -75907,10 +75907,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13186",
    "number": 13186
   },
+  "mobile-auth-bypass": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24526",
+   "number": 24526
+  },
   "mobile-auto-re-orchestrator": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13187",
    "number": 13187
+  },
+  "mobile-code-quality": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24527",
+   "number": 24527
   },
   "mobile-design": {
    "stars": 0,
@@ -75932,6 +75942,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13191",
    "number": 13191
   },
+  "mobile-insecure-storage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24528",
+   "number": 24528
+  },
   "mobile-ios-design": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13192",
@@ -75942,10 +75957,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13193",
    "number": 13193
   },
+  "mobile-network-security": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24529",
+   "number": 24529
+  },
   "mobile-onboarding": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13194",
    "number": 13194
+  },
+  "mobile-platform-interaction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24530",
+   "number": 24530
   },
   "mobile-platform-native-capabilities-integrate": {
    "stars": 0,
@@ -75962,6 +75987,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13197",
    "number": 13197
   },
+  "mobile-resilience": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24531",
+   "number": 24531
+  },
   "mobile-reverse": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13198",
@@ -75977,15 +76007,30 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13200",
    "number": 13200
   },
+  "mobile-security-playbooks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24532",
+   "number": 24532
+  },
   "mobile-ssl-pinning-bypass": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13201",
    "number": 13201
   },
+  "mobile-ui-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24533",
+   "number": 24533
+  },
   "mobile-ui-ux": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13202",
    "number": 13202
+  },
+  "mobile-weak-crypto": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24534",
+   "number": 24534
   },
   "mobilebox-cloud-phones": {
    "stars": 0,
@@ -76052,6 +76097,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13215",
    "number": 13215
   },
+  "modal-dialog-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24535",
+   "number": 24535
+  },
   "modal-guide": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13216",
@@ -76097,10 +76147,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13224",
    "number": 13224
   },
+  "model-bringup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24536",
+   "number": 24536
+  },
   "model-context-protocol": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13225",
    "number": 13225
+  },
+  "model-diff-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24537",
+   "number": 24537
+  },
+  "model-eval-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24538",
+   "number": 24538
   },
   "model-lab": {
    "stars": 0,
@@ -76182,6 +76247,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13241",
    "number": 13241
   },
+  "modern-cpp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24539",
+   "number": 24539
+  },
   "modern-css": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13242",
@@ -76201,6 +76271,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13244",
    "number": 13244
+  },
+  "modern-python": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24540",
+   "number": 24540
   },
   "modern-web-app-architecture": {
    "stars": 0,
@@ -76251,6 +76326,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13254",
    "number": 13254
+  },
+  "modernize-pr": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24541",
+   "number": 24541
   },
   "modernize-preflight": {
    "stars": 0,
@@ -76347,6 +76427,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13273",
    "number": 13273
   },
+  "moe-xray": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24542",
+   "number": 24542
+  },
   "moebius-sable": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13274",
@@ -76397,6 +76482,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13283",
    "number": 13283
   },
+  "mom-test": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24543",
+   "number": 24543
+  },
   "momentum-and-form": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13284",
@@ -76446,6 +76536,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13292",
    "number": 13292
+  },
+  "monetizing-innovation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24544",
+   "number": 24544
   },
   "money-arithmetic": {
    "stars": 0,
@@ -76677,6 +76772,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17913",
    "number": 17913
   },
+  "moodboard-first": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24545",
+   "number": 24545
+  },
   "moodle-external-api-development": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13338",
@@ -76686,6 +76786,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13339",
    "number": 13339
+  },
+  "mootant": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24546",
+   "number": 24546
   },
   "more-css": {
    "stars": 0,
@@ -76742,6 +76847,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13350",
    "number": 13350
   },
+  "motion-art-direction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24547",
+   "number": 24547
+  },
   "motion-assets": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13351",
@@ -76751,6 +76861,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13352",
    "number": 13352
+  },
+  "motion-background": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24548",
+   "number": 24548
   },
   "motion-best-practices": {
    "stars": 0,
@@ -76872,6 +76987,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13376",
    "number": 13376
   },
+  "motion-graphics-master-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24549",
+   "number": 24549
+  },
   "motion-graphics-multi-tool": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13377",
@@ -76942,6 +77062,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13390",
    "number": 13390
   },
+  "motion-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24550",
+   "number": 24550
+  },
   "motion-sound-design": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13391",
@@ -76961,6 +77086,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13394",
    "number": 13394
+  },
+  "motion-toolkit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24551",
+   "number": 24551
   },
   "motion-typography": {
    "stars": 0,
@@ -77021,6 +77151,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13406",
    "number": 13406
+  },
+  "movekit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24552",
+   "number": 24552
   },
   "movie-coupon": {
    "stars": 0,
@@ -77107,6 +77242,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13423",
    "number": 13423
   },
+  "mstack": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24553",
+   "number": 24553
+  },
+  "mtg-judge": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24554",
+   "number": 24554
+  },
   "mthdos-karpathy-guidelines": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13424",
@@ -77192,6 +77337,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13440",
    "number": 13440
   },
+  "multi-agent-crosscheck": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24555",
+   "number": 24555
+  },
+  "multi-agent-delegation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24556",
+   "number": 24556
+  },
   "multi-agent-patterns": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13441",
@@ -77246,6 +77401,21 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13451",
    "number": 13451
+  },
+  "multi-model-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24557",
+   "number": 24557
+  },
+  "multi-page-consistency-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24558",
+   "number": 24558
+  },
+  "multi-perspective-research": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24559",
+   "number": 24559
   },
   "multi-platform-apps-multi-platform": {
    "stars": 0,
@@ -77317,6 +77487,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13465",
    "number": 13465
   },
+  "multiclip-continuity": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24560",
+   "number": 24560
+  },
   "multimodal-ai": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13466",
@@ -77336,6 +77511,21 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13469",
    "number": 13469
+  },
+  "multimodal-daily-brief": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24561",
+   "number": 24561
+  },
+  "multimodal-paper-scout": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24562",
+   "number": 24562
+  },
+  "multimodal-related-work": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24563",
+   "number": 24563
   },
   "multimodal-stable-diffusion": {
    "stars": 0,
@@ -77366,6 +77556,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13475",
    "number": 13475
+  },
+  "muse-doctor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24564",
+   "number": 24564
   },
   "muse-google-veo-web": {
    "stars": 0,
@@ -77406,6 +77601,21 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13483",
    "number": 13483
+  },
+  "muse-swap": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24565",
+   "number": 24565
+  },
+  "muse-talk": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24566",
+   "number": 24566
+  },
+  "muse-video-character-consistency": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24567",
+   "number": 24567
   },
   "muse-video-planning-scripting": {
    "stars": 0,
@@ -78972,20 +79182,40 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13796",
    "number": 13796
   },
+  "museum-poster-reel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24568",
+   "number": 24568
+  },
   "mushare": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13797",
    "number": 13797
+  },
+  "music-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24569",
+   "number": 24569
   },
   "music-connect": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13798",
    "number": 13798
   },
+  "music-director": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24570",
+   "number": 24570
+  },
   "music-for-robots": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13799",
    "number": 13799
+  },
+  "music-gen": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24571",
+   "number": 24571
   },
   "music-generate": {
    "stars": 0,
@@ -79011,6 +79241,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13804",
    "number": 13804
+  },
+  "music-listener": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24572",
+   "number": 24572
   },
   "music-master": {
    "stars": 0,
@@ -79046,6 +79281,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13811",
    "number": 13811
+  },
+  "music-remix-ad-v2-fast": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24573",
+   "number": 24573
   },
   "music-sfx": {
    "stars": 0,
@@ -79091,6 +79331,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17914",
    "number": 17914
+  },
+  "mutation-testing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24574",
+   "number": 24574
   },
   "mutinybim": {
    "stars": 0,
@@ -79152,6 +79397,56 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13831",
    "number": 13831
   },
+  "muyang520-android-frida-hook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24575",
+   "number": 24575
+  },
+  "muyang520-android-frida-hook-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24576",
+   "number": 24576
+  },
+  "muyang520-anti-analysis-bypass": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24577",
+   "number": 24577
+  },
+  "muyang520-anti-analysis-bypass-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24578",
+   "number": 24578
+  },
+  "muyang520-ios-macho-re": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24579",
+   "number": 24579
+  },
+  "muyang520-ios-macho-re-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24580",
+   "number": 24580
+  },
+  "muyang520-mobile-auto-re-orchestrator": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24581",
+   "number": 24581
+  },
+  "muyang520-mobile-auto-re-orchestrator-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24582",
+   "number": 24582
+  },
+  "muyang520-protocol-sign-reconstruct": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24583",
+   "number": 24583
+  },
+  "muyang520-protocol-sign-reconstruct-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24584",
+   "number": 24584
+  },
   "mvp": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13832",
@@ -79177,6 +79472,21 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13836",
    "number": 13836
   },
+  "my-router": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24585",
+   "number": 24585
+  },
+  "my-tasks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24586",
+   "number": 24586
+  },
+  "mygo-maintenance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24587",
+   "number": 24587
+  },
   "mysql": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13837",
@@ -79187,10 +79497,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13838",
    "number": 13838
   },
+  "mysql-reporter": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24588",
+   "number": 24588
+  },
   "mythic": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13839",
    "number": 13839
+  },
+  "mythos-mode": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24589",
+   "number": 24589
+  },
+  "myvoice": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24590",
+   "number": 24590
   },
   "n1arko-post": {
    "stars": 0,
@@ -79387,6 +79712,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13878",
    "number": 13878
   },
+  "nano-code2video": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24591",
+   "number": 24591
+  },
+  "nano-coding": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24592",
+   "number": 24592
+  },
   "nano-settlement-verify": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13879",
@@ -79402,10 +79737,30 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13881",
    "number": 13881
   },
+  "nanobanana-ppt-visualizer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24593",
+   "number": 24593
+  },
   "nanogpt": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13882",
    "number": 13882
+  },
+  "nanolize": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24594",
+   "number": 24594
+  },
+  "nanolize-product": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24595",
+   "number": 24595
+  },
+  "nanolize-run": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24596",
+   "number": 24596
   },
   "nanomaterials-synthesis": {
    "stars": 0,
@@ -79426,6 +79781,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13886",
    "number": 13886
+  },
+  "narrated-motion-graphics": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24597",
+   "number": 24597
   },
   "narrative-baseline-mapper": {
    "stars": 0,
@@ -79482,6 +79842,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13897",
    "number": 13897
   },
+  "naruhodo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24598",
+   "number": 24598
+  },
   "nash-equilibrium": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13898",
@@ -79491,6 +79856,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13899",
    "number": 13899
+  },
+  "native-app-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24599",
+   "number": 24599
   },
   "native-boundaries": {
    "stars": 0,
@@ -79516,6 +79886,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13904",
    "number": 13904
+  },
+  "natural-browser-navigation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24600",
+   "number": 24600
   },
   "natural-writing-no-ai-slop": {
    "stars": 0,
@@ -79567,6 +79942,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13914",
    "number": 13914
   },
+  "navigation-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24601",
+   "number": 24601
+  },
   "nb3-live2d-studio": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13915",
@@ -79576,6 +79956,21 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13916",
    "number": 13916
+  },
+  "nb3-pixel-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24602",
+   "number": 24602
+  },
+  "nb3-pixel-paperdoll-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24603",
+   "number": 24603
+  },
+  "nb3-pixel-prop-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24604",
+   "number": 24604
   },
   "nb3-pixel-scene-craft": {
    "stars": 0,
@@ -79741,6 +80136,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/13949",
    "number": 13949
+  },
+  "ndw": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24605",
+   "number": 24605
   },
   "neat-freak": {
    "stars": 0,
@@ -80432,6 +80832,46 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14087",
    "number": 14087
   },
+  "nia-teams-agy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24606",
+   "number": 24606
+  },
+  "nia-teams-claude-code": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24607",
+   "number": 24607
+  },
+  "nia-teams-codex": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24608",
+   "number": 24608
+  },
+  "nia-teams-doubao": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24609",
+   "number": 24609
+  },
+  "nia-teams-droid": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24610",
+   "number": 24610
+  },
+  "nia-teams-dsh": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24611",
+   "number": 24611
+  },
+  "nia-teams-pi": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24612",
+   "number": 24612
+  },
+  "nia-teams-workbuddy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24613",
+   "number": 24613
+  },
   "niche-bending": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14088",
@@ -80467,6 +80907,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14094",
    "number": 14094
   },
+  "nightfall": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24614",
+   "number": 24614
+  },
   "nightshift": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14095",
@@ -80482,10 +80927,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14097",
    "number": 14097
   },
+  "nine-lines-nine-film-shots": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24615",
+   "number": 24615
+  },
   "nis2-readiness__2": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14098",
    "number": 14098
+  },
+  "nitish-r-g-orchestrate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24616",
+   "number": 24616
   },
   "nitro": {
    "stars": 0,
@@ -80531,6 +80986,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14107",
    "number": 14107
+  },
+  "no-ai-fingerprints": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24617",
+   "number": 24617
   },
   "no-comments": {
    "stars": 0,
@@ -80627,6 +81087,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14124",
    "number": 14124
   },
+  "nodejs-service-dev": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24618",
+   "number": 24618
+  },
   "noir-design": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14125",
@@ -80636,6 +81101,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14126",
    "number": 14126
+  },
+  "nomes": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24619",
+   "number": 24619
   },
   "nomos": {
    "stars": 0,
@@ -80827,6 +81297,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14137",
    "number": 14137
   },
+  "noodle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24620",
+   "number": 24620
+  },
   "north-star-metric": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14138",
@@ -80841,6 +81316,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14140",
    "number": 14140
+  },
+  "norwelltw-ui-motion": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24621",
+   "number": 24621
   },
   "nosql-expert": {
    "stars": 0,
@@ -80881,6 +81361,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14148",
    "number": 14148
+  },
+  "notebook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24622",
+   "number": 24622
   },
   "notebooklm-claude-code": {
    "stars": 0,
@@ -80946,6 +81431,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14161",
    "number": 14161
+  },
+  "notion-format": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24623",
+   "number": 24623
   },
   "notion-knowledge-capture": {
    "stars": 0,
@@ -81197,6 +81687,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14211",
    "number": 14211
   },
+  "novel-to-assets": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24624",
+   "number": 24624
+  },
   "novelty-check": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14212",
@@ -81232,6 +81727,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14218",
    "number": 14218
   },
+  "nrfitriazim-context-kit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24625",
+   "number": 24625
+  },
   "nsfw-ai-spicyapi": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14219",
@@ -81266,6 +81766,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14225",
    "number": 14225
+  },
+  "numbered-list-overlay": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24626",
+   "number": 24626
   },
   "numerical-methods": {
    "stars": 0,
@@ -81311,6 +81816,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14234",
    "number": 14234
+  },
+  "nvlabs-simplify-code": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24627",
+   "number": 24627
   },
   "nwb-conversion": {
    "stars": 0,
@@ -81387,6 +81897,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14249",
    "number": 14249
   },
+  "objects": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24628",
+   "number": 24628
+  },
   "obliteratus": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14250",
@@ -81446,6 +81961,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14261",
    "number": 14261
+  },
+  "observe-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24629",
+   "number": 24629
   },
   "observe-trace": {
    "stars": 0,
@@ -81522,10 +82042,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14276",
    "number": 14276
   },
+  "obsidian-skills": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24630",
+   "number": 24630
+  },
   "obtain-coupons-all-in-one": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14277",
    "number": 14277
+  },
+  "obviously-awesome": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24631",
+   "number": 24631
+  },
+  "occam": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24632",
+   "number": 24632
   },
   "occams-razor": {
    "stars": 0,
@@ -82312,6 +82847,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17949",
    "number": 17949
   },
+  "offline-simulator-packaging": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24633",
+   "number": 24633
+  },
   "offsite-signal-analyzer": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14429",
@@ -82412,6 +82952,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14448",
    "number": 14448
   },
+  "oil-video": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24634",
+   "number": 24634
+  },
   "oil-write": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14449",
@@ -82451,6 +82996,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14455",
    "number": 14455
+  },
+  "ollama-bridge": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24635",
+   "number": 24635
   },
   "ollama-local": {
    "stars": 0,
@@ -82527,10 +83077,100 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14470",
    "number": 14470
   },
+  "omgevingswet": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24636",
+   "number": 24636
+  },
+  "omni-agents-a2a": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24637",
+   "number": 24637
+  },
+  "omni-api-keys": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24638",
+   "number": 24638
+  },
   "omni-architecture": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14471",
    "number": 14471
+  },
+  "omni-auth": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24639",
+   "number": 24639
+  },
+  "omni-budget": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24640",
+   "number": 24640
+  },
+  "omni-cache": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24641",
+   "number": 24641
+  },
+  "omni-cli-tools": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24642",
+   "number": 24642
+  },
+  "omni-combos-routing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24643",
+   "number": 24643
+  },
+  "omni-compression": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24644",
+   "number": 24644
+  },
+  "omni-context-rtk": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24645",
+   "number": 24645
+  },
+  "omni-db-backups": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24646",
+   "number": 24646
+  },
+  "omni-github-skills": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24647",
+   "number": 24647
+  },
+  "omni-inference": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24648",
+   "number": 24648
+  },
+  "omni-mcp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24649",
+   "number": 24649
+  },
+  "omni-models": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24650",
+   "number": 24650
+  },
+  "omni-providers": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24651",
+   "number": 24651
+  },
+  "omni-proxies": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24652",
+   "number": 24652
+  },
+  "omni-resilience": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24653",
+   "number": 24653
   },
   "omni-sada": {
    "stars": 0,
@@ -82542,15 +83182,50 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14473",
    "number": 14473
   },
+  "omni-settings": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24654",
+   "number": 24654
+  },
+  "omni-sync-cloud": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24655",
+   "number": 24655
+  },
   "omni-token-optimizer": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14474",
    "number": 14474
   },
+  "omni-tunnels": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24656",
+   "number": 24656
+  },
+  "omni-usage-logs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24657",
+   "number": 24657
+  },
   "omni-validation": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14475",
    "number": 14475
+  },
+  "omni-version-manager": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24658",
+   "number": 24658
+  },
+  "omni-webhooks": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24659",
+   "number": 24659
+  },
+  "omniailab-ai-director": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24660",
+   "number": 24660
   },
   "omnicad-skill": {
    "stars": 0,
@@ -82561,6 +83236,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14477",
    "number": 14477
+  },
+  "omniroute": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24661",
+   "number": 24661
   },
   "omnistudio-callable-apex-generate": {
    "stars": 0,
@@ -82732,30 +83412,105 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14511",
    "number": 14511
   },
+  "onboarding-ui-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24662",
+   "number": 24662
+  },
   "onchain-analysis": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14512",
    "number": 14512
+  },
+  "one-color-from-the-poster-to-the-room": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24663",
+   "number": 24663
   },
   "one-drive-automation": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14513",
    "number": 14513
   },
+  "one-hook-five-headlines": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24664",
+   "number": 24664
+  },
+  "one-line-per-look": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24665",
+   "number": 24665
+  },
+  "one-mascot-five-worlds-with-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24666",
+   "number": 24666
+  },
+  "one-page-marketing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24667",
+   "number": 24667
+  },
+  "one-prompt-a-wall-of-edits": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24668",
+   "number": 24668
+  },
+  "one-rhythm-two-stories-with-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24669",
+   "number": 24669
+  },
+  "one-sentence-a-scene-for-every-phrase": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24670",
+   "number": 24670
+  },
   "one-shot-completion": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14514",
    "number": 14514
+  },
+  "one-story-one-picture-per-line": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24671",
+   "number": 24671
+  },
+  "one-stream-lanes": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24672",
+   "number": 24672
+  },
+  "one-take-stamped-and-posted": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24673",
+   "number": 24673
+  },
+  "one-take-two-eras": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24674",
+   "number": 24674
   },
   "one-take-vfx": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14515",
    "number": 14515
   },
+  "one-template-twenty-stories": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24675",
+   "number": 24675
+  },
   "one-three-one-rule": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14516",
    "number": 14516
+  },
+  "one-voice-a-graphic-on-every-line": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24676",
+   "number": 24676
   },
   "onedrive": {
    "stars": 0,
@@ -82771,6 +83526,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14519",
    "number": 14519
+  },
+  "oneplus-oppo-pad-macos-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24677",
+   "number": 24677
   },
   "oneroster-csv-validator": {
    "stars": 0,
@@ -82812,6 +83572,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14527",
    "number": 14527
   },
+  "oops": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24678",
+   "number": 24678
+  },
   "ooxml-surgeon": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14528",
@@ -82846,6 +83611,36 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14534",
    "number": 14534
+  },
+  "opd2515-fast-bringup": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24679",
+   "number": 24679
+  },
+  "opd2515-ipados27-flasher": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24680",
+   "number": 24680
+  },
+  "opd2515-pad-gui": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24681",
+   "number": 24681
+  },
+  "opd2515-rca": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24682",
+   "number": 24682
+  },
+  "opd2515-report-issue": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24683",
+   "number": 24683
+  },
+  "open-a-photo-and-show-the-idea-inside-with-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24684",
+   "number": 24684
   },
   "open-artifact": {
    "stars": 0,
@@ -82897,6 +83692,36 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17951",
    "number": 17951
   },
+  "open-mograph": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24685",
+   "number": 24685
+  },
+  "open-mograph-dataviz": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24686",
+   "number": 24686
+  },
+  "open-mograph-production-team": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24687",
+   "number": 24687
+  },
+  "open-mograph-repo-launch": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24688",
+   "number": 24688
+  },
+  "open-mograph-shorts": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24689",
+   "number": 24689
+  },
+  "open-mograph-web-canvas": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24690",
+   "number": 24690
+  },
   "open-notebook-k-dense": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14544",
@@ -82917,6 +83742,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14547",
    "number": 14547
   },
+  "open-redirect-testing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24691",
+   "number": 24691
+  },
+  "open-seo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24692",
+   "number": 24692
+  },
   "open-source-license": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14548",
@@ -82931,6 +83766,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14550",
    "number": 14550
+  },
+  "open-sourcing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24693",
+   "number": 24693
   },
   "open-web": {
    "stars": 0,
@@ -83712,6 +84552,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14706",
    "number": 14706
   },
+  "opencode-ai": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24694",
+   "number": 24694
+  },
   "opencode-cli": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14707",
@@ -83726,6 +84571,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14709",
    "number": 14709
+  },
+  "openfactory": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24695",
+   "number": 24695
   },
   "openfold3": {
    "stars": 0,
@@ -84032,10 +84882,65 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14769",
    "number": 14769
   },
+  "ops-backups": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24696",
+   "number": 24696
+  },
+  "ops-certificates": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24697",
+   "number": 24697
+  },
+  "ops-collaboration": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24698",
+   "number": 24698
+  },
+  "ops-data-sync": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24699",
+   "number": 24699
+  },
+  "ops-disk-and-storage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24700",
+   "number": 24700
+  },
+  "ops-mail-delivery": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24701",
+   "number": 24701
+  },
+  "ops-model-providers": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24702",
+   "number": 24702
+  },
   "ops-monitoring": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14770",
    "number": 14770
+  },
+  "ops-outside-connections": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24703",
+   "number": 24703
+  },
+  "ops-queues-and-workers": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24704",
+   "number": 24704
+  },
+  "ops-sign-in-anomalies": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24705",
+   "number": 24705
+  },
+  "ops-upgrades": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24706",
+   "number": 24706
   },
   "opsec": {
    "stars": 0,
@@ -84061,6 +84966,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14775",
    "number": 14775
+  },
+  "optimization-ledger": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24707",
+   "number": 24707
   },
   "optimization-search-policy": {
    "stars": 0,
@@ -84157,6 +85067,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14794",
    "number": 14794
   },
+  "opus-5.6_blender_motion_graphics_skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24708",
+   "number": 24708
+  },
   "opusclip": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14795",
@@ -84237,6 +85152,46 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14810",
    "number": 14810
   },
+  "orchestrate-build": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24709",
+   "number": 24709
+  },
+  "orchestrate-interview": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24710",
+   "number": 24710
+  },
+  "orchestrate-package": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24711",
+   "number": 24711
+  },
+  "orchestrate-reference": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24712",
+   "number": 24712
+  },
+  "orchestrate-score": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24713",
+   "number": 24713
+  },
+  "orchestrate-submit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24714",
+   "number": 24714
+  },
+  "orchestrate-test-fix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24715",
+   "number": 24715
+  },
+  "orchestrating": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24716",
+   "number": 24716
+  },
   "orchestrating-llm-attacks-with-pyrit": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14811",
@@ -84282,6 +85237,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14819",
    "number": 14819
   },
+  "organizar": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24717",
+   "number": 24717
+  },
   "organization-design": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14820",
@@ -84302,6 +85262,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14823",
    "number": 14823
   },
+  "original-edited-and-the-timeline": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24718",
+   "number": 24718
+  },
+  "orm-leak": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24719",
+   "number": 24719
+  },
   "os-process-placement": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14824",
@@ -84317,6 +85287,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14826",
    "number": 14826
   },
+  "osint-enrich": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24720",
+   "number": 24720
+  },
   "osint-investigation": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14827",
@@ -84331,6 +85306,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14829",
    "number": 14829
+  },
+  "osint-tools": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24721",
+   "number": 24721
+  },
+  "oss-code-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24722",
+   "number": 24722
   },
   "oss-forensics": {
    "stars": 0,
@@ -84351,6 +85336,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14833",
    "number": 14833
+  },
+  "ossfuzz": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24723",
+   "number": 24723
   },
   "osterwalder-canvas-architect": {
    "stars": 0,
@@ -84402,6 +85392,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14843",
    "number": 14843
   },
+  "otp-bruteforce-testing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24724",
+   "number": 24724
+  },
   "oura": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14844",
@@ -84442,6 +85437,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14851",
    "number": 14851
   },
+  "outlining-a-search-page": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24725",
+   "number": 24725
+  },
   "outlook-automation": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14852",
@@ -84451,6 +85451,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14853",
    "number": 14853
+  },
+  "output-parity": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24726",
+   "number": 24726
   },
   "output-skill": {
    "stars": 0,
@@ -84496,6 +85501,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14862",
    "number": 14862
+  },
+  "overheid-data": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24727",
+   "number": 24727
+  },
+  "overheidsorganisaties": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24728",
+   "number": 24728
   },
   "overleaf-collaboration": {
    "stars": 0,
@@ -84627,6 +85642,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14888",
    "number": 14888
   },
+  "p1-unauth-recon-agent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24729",
+   "number": 24729
+  },
   "p5js": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14889",
@@ -84752,6 +85772,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14913",
    "number": 14913
   },
+  "pai-econ-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24730",
+   "number": 24730
+  },
   "paid-ads-health-roas": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14914",
@@ -84767,6 +85792,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14916",
    "number": 14916
   },
+  "paid-generation-credit-guardrails": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24731",
+   "number": 24731
+  },
   "paid-measurement-loop": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14917",
@@ -84781,6 +85811,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14919",
    "number": 14919
+  },
+  "paint2blood": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24732",
+   "number": 24732
   },
   "painterly": {
    "stars": 0,
@@ -84852,6 +85887,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14932",
    "number": 14932
   },
+  "paper-analysis-assistant": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24733",
+   "number": 24733
+  },
   "paper-analyzer": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17954",
@@ -84906,6 +85946,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14940",
    "number": 14940
+  },
+  "paper-cutout-explainer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24734",
+   "number": 24734
+  },
+  "paper-deaiify": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24735",
+   "number": 24735
   },
   "paper-deck": {
    "stars": 0,
@@ -84982,6 +86032,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14954",
    "number": 14954
   },
+  "paper-pop-out": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24736",
+   "number": 24736
+  },
   "paper-poster": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14955",
@@ -84996,6 +86051,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/14957",
    "number": 14957
+  },
+  "paper-reading": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24737",
+   "number": 24737
   },
   "paper-relief-map": {
    "stars": 0,
@@ -85262,6 +86322,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15009",
    "number": 15009
   },
+  "parallel-sessions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24738",
+   "number": 24738
+  },
+  "parallel-task-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24739",
+   "number": 24739
+  },
   "parallel-universe": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15010",
@@ -85281,6 +86351,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15013",
    "number": 15013
+  },
+  "parameter-pollution": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24740",
+   "number": 24740
+  },
+  "parameter-uncertainty-and-sensitivity-analysis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24741",
+   "number": 24741
   },
   "parametric-curve-anatomy": {
    "stars": 0,
@@ -85417,6 +86497,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15040",
    "number": 15040
   },
+  "password-reset-flaws": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24742",
+   "number": 24742
+  },
   "patch": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15041",
@@ -85441,6 +86526,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15045",
    "number": 15045
+  },
+  "patching-bugs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24743",
+   "number": 24743
   },
   "patchwork": {
    "stars": 0,
@@ -85607,6 +86697,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15078",
    "number": 15078
   },
+  "paywall-expert": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24744",
+   "number": 24744
+  },
   "paywall-upgrade-cro-aicodedecode": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15079",
@@ -85681,6 +86776,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15093",
    "number": 15093
+  },
+  "pcb-layout-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24745",
+   "number": 24745
   },
   "pcb-placement": {
    "stars": 0,
@@ -85832,6 +86932,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15122",
    "number": 15122
   },
+  "pdok": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24746",
+   "number": 24746
+  },
   "pead_opportunity_skill": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15123",
@@ -85947,6 +87052,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15145",
    "number": 15145
   },
+  "pentest-internal-network": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24747",
+   "number": 24747
+  },
+  "pentest-mobile": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24748",
+   "number": 24748
+  },
   "pentest-task-tree": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15146",
@@ -85956,6 +87071,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15147",
    "number": 15147
+  },
+  "pentest-web-methodology": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24749",
+   "number": 24749
   },
   "people": {
    "stars": 0,
@@ -85976,6 +87096,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15151",
    "number": 15151
+  },
+  "people-who-helped": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24750",
+   "number": 24750
   },
   "peptide-design": {
    "stars": 0,
@@ -86101,6 +87226,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15176",
    "number": 15176
+  },
+  "performance-proof": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24751",
+   "number": 24751
   },
   "performance-report": {
    "stars": 0,
@@ -86992,10 +88122,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15354",
    "number": 15354
   },
+  "perguntar-familia": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24752",
+   "number": 24752
+  },
   "peripherals": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15355",
    "number": 15355
+  },
+  "periskope-org-get-started": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24753",
+   "number": 24753
   },
   "perl-pro": {
    "stars": 0,
@@ -87057,6 +88197,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15366",
    "number": 15366
   },
+  "persian-writing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24754",
+   "number": 24754
+  },
   "persistencia-swiftdata": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15367",
@@ -87091,6 +88236,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15373",
    "number": 15373
+  },
+  "personal-agent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24755",
+   "number": 24755
   },
   "personal-branding": {
    "stars": 0,
@@ -87131,6 +88281,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15381",
    "number": 15381
+  },
+  "pesquisar-ramo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24756",
+   "number": 24756
   },
   "pester-migration": {
    "stars": 0,
@@ -87262,6 +88417,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15407",
    "number": 15407
   },
+  "phone-ugc-ad": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24757",
+   "number": 24757
+  },
   "photo-atlas": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15408",
@@ -87307,6 +88467,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15416",
    "number": 15416
   },
+  "photographic": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24758",
+   "number": 24758
+  },
   "photographing-software": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15417",
@@ -87326,6 +88491,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15420",
    "number": 15420
+  },
+  "php-best-practices": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24759",
+   "number": 24759
   },
   "php-lsp": {
    "stars": 0,
@@ -87371,6 +88541,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15429",
    "number": 15429
+  },
+  "physics-model-validation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24760",
+   "number": 24760
   },
   "physics-pro": {
    "stars": 0,
@@ -87442,6 +88617,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15443",
    "number": 15443
   },
+  "pick-your-guitar-back-up-with-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24761",
+   "number": 24761
+  },
   "pid-generator": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15444",
@@ -87467,6 +88647,21 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15448",
    "number": 15448
   },
+  "pillumina-diagnose": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24762",
+   "number": 24762
+  },
+  "pillumina-doctor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24763",
+   "number": 24763
+  },
+  "pillumina-learn": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24764",
+   "number": 24764
+  },
   "pilot-protocol": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15449",
@@ -87476,6 +88671,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15450",
    "number": 15450
+  },
+  "pin-and-prove-a-voice-fix": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24765",
+   "number": 24765
   },
   "pin-best-practice-preference": {
    "stars": 0,
@@ -87602,6 +88802,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15472",
    "number": 15472
   },
+  "pixel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24766",
+   "number": 24766
+  },
   "pixel-16bit": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15473",
@@ -87617,6 +88822,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15475",
    "number": 15475
   },
+  "pixel-building-pipeline": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24767",
+   "number": 24767
+  },
   "pixel-diorama": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15476",
@@ -87627,15 +88837,30 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15477",
    "number": 15477
   },
+  "pixel-scene-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24768",
+   "number": 24768
+  },
   "pixel-science-3d": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15478",
    "number": 15478
   },
+  "pixel-sidescroller-craft": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24769",
+   "number": 24769
+  },
   "pixel-stack-skill": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15479",
    "number": 15479
+  },
+  "pixel-vfx-author": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24770",
+   "number": 24770
   },
   "pixel-water-and-25d-layers": {
    "stars": 0,
@@ -87647,10 +88872,30 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15480",
    "number": 15480
   },
+  "pixel-worlds": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24771",
+   "number": 24771
+  },
   "pixel2motion": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15481",
    "number": 15481
+  },
+  "pixelbanana": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24772",
+   "number": 24772
+  },
+  "pixelbanana-anim": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24773",
+   "number": 24773
+  },
+  "pixelbanana-video-anim": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24774",
+   "number": 24774
   },
   "pixelbin-media": {
    "stars": 0,
@@ -87697,6 +88942,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15490",
    "number": 15490
   },
+  "pixilui-icons": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24775",
+   "number": 24775
+  },
   "pkpd-modeling-base": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15491",
@@ -87741,6 +88991,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15499",
    "number": 15499
+  },
+  "plan-and-automate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24776",
+   "number": 24776
   },
   "plan-api-deprecation": {
    "stars": 0,
@@ -87842,6 +89097,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15519",
    "number": 15519
   },
+  "plan-mode": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24777",
+   "number": 24777
+  },
   "plan-orchestrate": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15520",
@@ -87911,6 +89171,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15533",
    "number": 15533
+  },
+  "plan-weave": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24778",
+   "number": 24778
   },
   "plan-work": {
    "stars": 0,
@@ -87987,6 +89252,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15548",
    "number": 15548
   },
+  "planning-the-schedule-of-a-goal": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24779",
+   "number": 24779
+  },
   "planning-with-files": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15549",
@@ -87996,6 +89266,31 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15550",
    "number": 15550
+  },
+  "planning-with-files-ar": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24780",
+   "number": 24780
+  },
+  "planning-with-files-de": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24781",
+   "number": 24781
+  },
+  "planning-with-files-es": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24782",
+   "number": 24782
+  },
+  "planning-with-files-zh": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24783",
+   "number": 24783
+  },
+  "planning-with-files-zht": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24784",
+   "number": 24784
   },
   "plannotator": {
    "stars": 0,
@@ -88312,6 +89607,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15613",
    "number": 15613
   },
+  "platform-observability": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24785",
+   "number": 24785
+  },
   "platform-permission-set-generate": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15614",
@@ -88326,6 +89626,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15616",
    "number": 15616
+  },
+  "platform-release-engineering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24786",
+   "number": 24786
   },
   "platform-report-generate": {
    "stars": 0,
@@ -88351,6 +89656,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15621",
    "number": 15621
+  },
+  "platform-service-connectivity": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24787",
+   "number": 24787
   },
   "platform-sharing-owd-configure": {
    "stars": 0,
@@ -88442,6 +89752,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15639",
    "number": 15639
   },
+  "playful-companion": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24788",
+   "number": 24788
+  },
   "playground": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15640",
@@ -88527,6 +89842,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15656",
    "number": 15656
   },
+  "playwright-mcp": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24789",
+   "number": 24789
+  },
   "playwright-migrate": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15657",
@@ -88562,6 +89882,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15663",
    "number": 15663
   },
+  "playwright-triage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24790",
+   "number": 24790
+  },
   "plc-program-design": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15664",
@@ -88581,6 +89906,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15667",
    "number": 15667
+  },
+  "plotpartyai-script-breakdown": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24791",
+   "number": 24791
+  },
+  "plotpartyai-script-writer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24792",
+   "number": 24792
   },
   "plugin-creator": {
    "stars": 0,
@@ -88612,10 +89947,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15673",
    "number": 15673
   },
+  "plugin_skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24793",
+   "number": 24793
+  },
   "plugins": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15674",
    "number": 15674
+  },
+  "pm-agent": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24794",
+   "number": 24794
   },
   "pm-field-guide": {
    "stars": 0,
@@ -88692,6 +90037,21 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15689",
    "number": 15689
   },
+  "podcast-clip-styles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24795",
+   "number": 24795
+  },
+  "podcast-clip-with-an-x-ray-hook": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24796",
+   "number": 24796
+  },
+  "podcast-clips-on-a-laptop-at-night": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24797",
+   "number": 24797
+  },
   "podcast-distribution": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15690",
@@ -88736,6 +90096,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15697",
    "number": 15697
+  },
+  "pointnote": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24798",
+   "number": 24798
   },
   "poisoned-pipeline-execution": {
    "stars": 0,
@@ -88832,6 +90197,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15716",
    "number": 15716
   },
+  "politie-data": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24799",
+   "number": 24799
+  },
+  "pollen": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24800",
+   "number": 24800
+  },
   "pollinations-guide": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15717",
@@ -88861,6 +90236,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15722",
    "number": 15722
+  },
+  "ponytail": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24801",
+   "number": 24801
   },
   "ponytail-audit-over-engineering": {
    "stars": 0,
@@ -88951,6 +90331,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15740",
    "number": 15740
+  },
+  "poppy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24802",
+   "number": 24802
   },
   "popular-web-designs": {
    "stars": 0,
@@ -89152,6 +90537,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15778",
    "number": 15778
   },
+  "post-everywhere": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24803",
+   "number": 24803
+  },
+  "post-exploitation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24804",
+   "number": 24804
+  },
   "post-exploiting-microsoft-graph-with-graphrunner": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15779",
@@ -89222,10 +90617,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15792",
    "number": 15792
   },
+  "post-patch-validation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24805",
+   "number": 24805
+  },
   "post-reaction-tagged-support-requests-to-ops-triage-channel": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15793",
    "number": 15793
+  },
+  "post-release": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24806",
+   "number": 24806
   },
   "post-scheduler": {
    "stars": 0,
@@ -89407,6 +90812,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15829",
    "number": 15829
   },
+  "postonce": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24807",
+   "number": 24807
+  },
   "potato-blindspots": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15830",
@@ -89447,6 +90857,61 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15837",
    "number": 15837
   },
+  "poteto-adversarial-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24808",
+   "number": 24808
+  },
+  "poteto-ast-grep": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24809",
+   "number": 24809
+  },
+  "poteto-brain": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24810",
+   "number": 24810
+  },
+  "poteto-brain-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24811",
+   "number": 24811
+  },
+  "poteto-codex": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24812",
+   "number": 24812
+  },
+  "poteto-debugging": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24813",
+   "number": 24813
+  },
+  "poteto-deploy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24814",
+   "number": 24814
+  },
+  "poteto-distilled": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24815",
+   "number": 24815
+  },
+  "poteto-execute": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24816",
+   "number": 24816
+  },
+  "poteto-find-skills": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24817",
+   "number": 24817
+  },
+  "poteto-frontend-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24818",
+   "number": 24818
+  },
   "poteto-help": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15838",
@@ -89462,6 +90927,26 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15840",
    "number": 15840
   },
+  "poteto-how": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24819",
+   "number": 24819
+  },
+  "poteto-interaction-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24820",
+   "number": 24820
+  },
+  "poteto-make-interfaces-feel-better": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24821",
+   "number": 24821
+  },
+  "poteto-meditate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24822",
+   "number": 24822
+  },
   "poteto-mode": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15841",
@@ -89471,6 +90956,81 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15842",
    "number": 15842
+  },
+  "poteto-plan": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24823",
+   "number": 24823
+  },
+  "poteto-plan-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24824",
+   "number": 24824
+  },
+  "poteto-quality": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24825",
+   "number": 24825
+  },
+  "poteto-react-best-practices": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24826",
+   "number": 24826
+  },
+  "poteto-refine": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24827",
+   "number": 24827
+  },
+  "poteto-reflect": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24828",
+   "number": 24828
+  },
+  "poteto-reflect-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24829",
+   "number": 24829
+  },
+  "poteto-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24830",
+   "number": 24830
+  },
+  "poteto-review-2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24831",
+   "number": 24831
+  },
+  "poteto-ruminate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24832",
+   "number": 24832
+  },
+  "poteto-schedule": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24833",
+   "number": 24833
+  },
+  "poteto-skill-creator": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24834",
+   "number": 24834
+  },
+  "poteto-testing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24835",
+   "number": 24835
+  },
+  "poteto-todo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24836",
+   "number": 24836
+  },
+  "poteto-unslop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24837",
+   "number": 24837
   },
   "power-apps-code-app-scaffold": {
    "stars": 0,
@@ -89572,6 +91132,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15861",
    "number": 15861
   },
+  "ppt-master": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24838",
+   "number": 24838
+  },
   "ppt-personal-defense": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15862",
@@ -89591,6 +91156,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15865",
    "number": 15865
+  },
+  "ppta-ipb-skills": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24839",
+   "number": 24839
   },
   "pptx": {
    "stars": 0,
@@ -89707,6 +91277,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15888",
    "number": 15888
   },
+  "pr-comment-writing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24840",
+   "number": 24840
+  },
   "pr-comms": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15889",
@@ -89716,6 +91291,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15890",
    "number": 15890
+  },
+  "pr-description": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24841",
+   "number": 24841
   },
   "pr-evidence": {
    "stars": 0,
@@ -89732,10 +91312,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15893",
    "number": 15893
   },
+  "pr-handle-comments": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24842",
+   "number": 24842
+  },
+  "pr-improver": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24843",
+   "number": 24843
+  },
   "pr-lens": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15894",
    "number": 15894
+  },
+  "pr-lifecycle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24844",
+   "number": 24844
   },
   "pr-link-issue": {
    "stars": 0,
@@ -89767,15 +91362,40 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15900",
    "number": 15900
   },
+  "pr-review-merge": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24845",
+   "number": 24845
+  },
+  "pr-review-ste": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24846",
+   "number": 24846
+  },
   "pr-screenshots": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15901",
    "number": 15901
   },
+  "pr-security-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24847",
+   "number": 24847
+  },
   "pr-specialist": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15902",
    "number": 15902
+  },
+  "pr-squash-message": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24848",
+   "number": 24848
+  },
+  "pr-summary": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24849",
+   "number": 24849
   },
   "pr-to-video-hyperframes": {
    "stars": 0,
@@ -89817,6 +91437,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15910",
    "number": 15910
   },
+  "pragmatic-programmer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24850",
+   "number": 24850
+  },
   "prayer-keeper-lite": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15911",
@@ -89826,6 +91451,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15912",
    "number": 15912
+  },
+  "prd-bomb-detector": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24851",
+   "number": 24851
   },
   "prd-builder": {
    "stars": 0,
@@ -89846,6 +91476,21 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15916",
    "number": 15916
+  },
+  "prd-to-demo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24852",
+   "number": 24852
+  },
+  "prd-writing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24853",
+   "number": 24853
+  },
+  "prd-writing-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24854",
+   "number": 24854
   },
   "prd-writing-standards": {
    "stars": 0,
@@ -89897,6 +91542,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15926",
    "number": 15926
   },
+  "predictable-revenue": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24855",
+   "number": 24855
+  },
   "preference-frequency-manager": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15927",
@@ -89907,6 +91557,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15928",
    "number": 15928
   },
+  "prefill-and-kv": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24856",
+   "number": 24856
+  },
   "prefill-contract": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15929",
@@ -89916,6 +91571,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15930",
    "number": 15930
+  },
+  "preload-panel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24857",
+   "number": 24857
   },
   "premarket_trade_checklist_skill": {
    "stars": 0,
@@ -89936,6 +91596,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15934",
    "number": 15934
+  },
+  "premium-saas-web": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24858",
+   "number": 24858
   },
   "premium-web-design": {
    "stars": 0,
@@ -89962,6 +91627,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/17969",
    "number": 17969
   },
+  "prepare-regression": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24859",
+   "number": 24859
+  },
   "prepare-travel-risk-assessment": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15939",
@@ -89971,6 +91641,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15940",
    "number": 15940
+  },
+  "preroll-remix-game": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24860",
+   "number": 24860
   },
   "presale-marketing-sop": {
    "stars": 0,
@@ -90011,6 +91686,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15947",
    "number": 15947
+  },
+  "presentations": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24861",
+   "number": 24861
   },
   "presenter": {
    "stars": 0,
@@ -90167,6 +91847,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15978",
    "number": 15978
   },
+  "previdencia": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24862",
+   "number": 24862
+  },
   "preview": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15979",
@@ -90182,6 +91867,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15981",
    "number": 15981
   },
+  "price-comparison": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24863",
+   "number": 24863
+  },
   "price-psychology-strategist": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15982",
@@ -90196,6 +91886,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15984",
    "number": 15984
+  },
+  "pricing": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24864",
+   "number": 24864
   },
   "pricing-buyer-pays": {
    "stars": 0,
@@ -90221,6 +91916,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/15989",
    "number": 15989
+  },
+  "pricing-page-slop-repair": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24865",
+   "number": 24865
   },
   "pricing-saas": {
    "stars": 0,
@@ -90572,6 +92272,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16059",
    "number": 16059
   },
+  "principles": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24866",
+   "number": 24866
+  },
+  "print": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24867",
+   "number": 24867
+  },
   "print-designer": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16060",
@@ -90772,6 +92482,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16099",
    "number": 16099
   },
+  "procedural-morphogenesis": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24868",
+   "number": 24868
+  },
   "procedural-rocks": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16100",
@@ -90841,6 +92556,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16113",
    "number": 16113
+  },
+  "producing-a-video": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24869",
+   "number": 24869
   },
   "product": {
    "stars": 0,
@@ -90957,6 +92677,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16136",
    "number": 16136
   },
+  "product-fidelity-review": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24870",
+   "number": 24870
+  },
+  "product-film": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24871",
+   "number": 24871
+  },
   "product-from-scratch": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16137",
@@ -90996,6 +92726,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16144",
    "number": 16144
+  },
+  "product-launch-promo": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24872",
+   "number": 24872
   },
   "product-launch-video": {
    "stars": 0,
@@ -91052,6 +92787,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16155",
    "number": 16155
   },
+  "product-montage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24873",
+   "number": 24873
+  },
   "product-motion-ads": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16156",
@@ -91071,6 +92811,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16159",
    "number": 16159
+  },
+  "product-rd-workflow": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24874",
+   "number": 24874
   },
   "product-requirements-analyst": {
    "stars": 0,
@@ -91092,15 +92837,65 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16163",
    "number": 16163
   },
+  "product-shot": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24875",
+   "number": 24875
+  },
+  "product-shots": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24876",
+   "number": 24876
+  },
+  "product-shots-ad-creative": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24877",
+   "number": 24877
+  },
+  "product-shots-detail-page": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24878",
+   "number": 24878
+  },
+  "product-shots-image-gen": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24879",
+   "number": 24879
+  },
+  "product-shots-main-image": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24880",
+   "number": 24880
+  },
+  "product-shots-multi-angle": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24881",
+   "number": 24881
+  },
+  "product-shots-social-post": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24882",
+   "number": 24882
+  },
   "product-skills": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16164",
    "number": 16164
   },
+  "product-specific-direction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24883",
+   "number": 24883
+  },
   "product-spin": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16165",
    "number": 16165
+  },
+  "product-story-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24884",
+   "number": 24884
   },
   "product-strategist-aicodedecode": {
    "stars": 0,
@@ -91116,6 +92911,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16168",
    "number": 16168
+  },
+  "product-ui-ux-design": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24885",
+   "number": 24885
   },
   "product-update-newsletter": {
    "stars": 0,
@@ -91242,6 +93042,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16193",
    "number": 16193
   },
+  "programmatic-figure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24886",
+   "number": 24886
+  },
   "programmatic-seo": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16194",
@@ -91256,6 +93061,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16196",
    "number": 16196
+  },
+  "programmatic-tools": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24887",
+   "number": 24887
   },
   "progress-audit": {
    "stars": 0,
@@ -91286,6 +93096,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16202",
    "number": 16202
+  },
+  "project-blueprint": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24888",
+   "number": 24888
   },
   "project-brief": {
    "stars": 0,
@@ -91321,6 +93136,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16209",
    "number": 16209
+  },
+  "project-goals": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24889",
+   "number": 24889
   },
   "project-handoff": {
    "stars": 0,
@@ -91381,6 +93201,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16221",
    "number": 16221
+  },
+  "project-verifier": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24890",
+   "number": 24890
   },
   "project-workflow-analysis-blueprint-generator": {
    "stars": 0,
@@ -91507,6 +93332,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16246",
    "number": 16246
   },
+  "prompt-expander": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24891",
+   "number": 24891
+  },
   "prompt-factory": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16247",
@@ -91572,10 +93402,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16259",
    "number": 16259
   },
+  "prompt-reference-packet": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24892",
+   "number": 24892
+  },
   "prompt-reviewer": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16260",
    "number": 16260
+  },
+  "prompt-roast": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24893",
+   "number": 24893
   },
   "prompt-to-design": {
    "stars": 0,
@@ -91621,6 +93461,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16269",
    "number": 16269
+  },
+  "proof-cv": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24894",
+   "number": 24894
   },
   "proof-kb": {
    "stars": 0,
@@ -91832,6 +93677,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16311",
    "number": 16311
   },
+  "prototype-figure": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24895",
+   "number": 24895
+  },
   "prototype-pollution": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16312",
@@ -91862,10 +93712,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16317",
    "number": 16317
   },
+  "prove-patch": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24896",
+   "number": 24896
+  },
+  "proxima-rodada": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24897",
+   "number": 24897
+  },
   "proxy-misconfig": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16318",
    "number": 16318
+  },
+  "prun": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24898",
+   "number": 24898
   },
   "prune-complexity": {
    "stars": 0,
@@ -91891,6 +93756,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16323",
    "number": 16323
+  },
+  "ps2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24899",
+   "number": 24899
   },
   "ps2-y2k": {
    "stars": 0,
@@ -92027,6 +93897,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16348",
    "number": 16348
   },
+  "publishing-a-search-page": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24900",
+   "number": 24900
+  },
   "publora-social-posting": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16349",
@@ -92071,6 +93946,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16357",
    "number": 16357
+  },
+  "pulse-template": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24901",
+   "number": 24901
   },
   "pumpgrok-setup": {
    "stars": 0,
@@ -92127,6 +94007,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16367",
    "number": 16367
   },
+  "put-your-reel-on-a-monitor-with-claude": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24902",
+   "number": 24902
+  },
   "puzzle": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16368",
@@ -92167,6 +94052,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16375",
    "number": 16375
   },
+  "pwn-request": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24903",
+   "number": 24903
+  },
   "pya": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16376",
@@ -92196,6 +94086,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16381",
    "number": 16381
+  },
+  "pydantic-v1-to-v2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24904",
+   "number": 24904
   },
   "pydeseq2-0-5-4": {
    "stars": 0,
@@ -92512,6 +94407,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16444",
    "number": 16444
   },
+  "python-script-generator": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24905",
+   "number": 24905
+  },
+  "python-service-dev": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24906",
+   "number": 24906
+  },
   "python-testing-patterns": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16445",
@@ -92526,6 +94431,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16447",
    "number": 16447
+  },
+  "pythonation-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24907",
+   "number": 24907
   },
   "pytorch": {
    "stars": 0,
@@ -92592,6 +94502,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16460",
    "number": 16460
   },
+  "qa-automation-pro-skill": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24908",
+   "number": 24908
+  },
   "qa-checklist": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16461",
@@ -92636,6 +94551,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16469",
    "number": 16469
+  },
+  "qa-test-reviewer": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24909",
+   "number": 24909
   },
   "qc-meteo": {
    "stars": 0,
@@ -92902,6 +94822,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16522",
    "number": 16522
   },
+  "qiaodoumay-cli": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24910",
+   "number": 24910
+  },
   "qiaomu-anything-to-notebooklm": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16523",
@@ -92997,6 +94922,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16541",
    "number": 16541
   },
+  "quality-assurance": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24911",
+   "number": 24911
+  },
   "quality-check": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16542",
@@ -93056,6 +94986,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16553",
    "number": 16553
+  },
+  "quant-autopsy": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24912",
+   "number": 24912
   },
   "quant-backtest-guard": {
    "stars": 0,
@@ -93217,6 +95152,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16584",
    "number": 16584
   },
+  "quiet-wins": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24913",
+   "number": 24913
+  },
   "quiron": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16585",
@@ -93362,6 +95302,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16613",
    "number": 16613
   },
+  "raadsinformatie": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24914",
+   "number": 24914
+  },
   "rabbit-hole": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16614",
@@ -93431,6 +95376,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16627",
    "number": 16627
+  },
+  "raea": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24915",
+   "number": 24915
   },
   "raffle-winner-picker": {
    "stars": 0,
@@ -93507,6 +95457,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16642",
    "number": 16642
   },
+  "rails-lessons": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24916",
+   "number": 24916
+  },
   "rails-pro": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16643",
@@ -93531,6 +95486,66 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16647",
    "number": 16647
+  },
+  "ralstonraphael-blender-animation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24917",
+   "number": 24917
+  },
+  "ralstonraphael-blender-asset-qa": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24918",
+   "number": 24918
+  },
+  "ralstonraphael-blender-hair-grooming": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24919",
+   "number": 24919
+  },
+  "ralstonraphael-blender-physics-simulation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24920",
+   "number": 24920
+  },
+  "ralstonraphael-blender-procedural-modeling": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24921",
+   "number": 24921
+  },
+  "ralstonraphael-blender-rendering": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24922",
+   "number": 24922
+  },
+  "ralstonraphael-blender-sculpting": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24923",
+   "number": 24923
+  },
+  "ralstonraphael-blender-texture-baking": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24924",
+   "number": 24924
+  },
+  "ralstonraphael-de-slop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24925",
+   "number": 24925
+  },
+  "ralstonraphael-edit-video": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24926",
+   "number": 24926
+  },
+  "ralstonraphael-roblox-animation": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24927",
+   "number": 24927
+  },
+  "ralstonraphael-yt": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24928",
+   "number": 24928
   },
   "ramen-profitability": {
    "stars": 0,
@@ -93562,6 +95577,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16653",
    "number": 16653
   },
+  "raphaelbgr-cinematography": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24929",
+   "number": 24929
+  },
   "ratatui": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16654",
@@ -93577,6 +95597,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16656",
    "number": 16656
   },
+  "raw-clip-below-finished-edit-on-top": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24930",
+   "number": 24930
+  },
   "raw-clip-motion-editor": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16657",
@@ -93586,6 +95611,36 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16658",
    "number": 16658
+  },
+  "raw-home-tour-to-cinematic-listing-reel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24931",
+   "number": 24931
+  },
+  "raw-podcast-clip-to-a-cinematic-reel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24932",
+   "number": 24932
+  },
+  "raw-script-and-edit-on-one-screen": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24933",
+   "number": 24933
+  },
+  "raw-take-to-a-data-reel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24934",
+   "number": 24934
+  },
+  "raw-talking-head-to-a-scroll-stopping-reel": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24935",
+   "number": 24935
+  },
+  "raw-vs-edit-perfectionism-cut-live": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24936",
+   "number": 24936
   },
   "ray-data": {
    "stars": 0,
@@ -93627,6 +95682,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16666",
    "number": 16666
   },
+  "rce": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24937",
+   "number": 24937
+  },
+  "rce-cmdi-sink-chains": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24938",
+   "number": 24938
+  },
   "rclone-cli": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16667",
@@ -93652,10 +95717,25 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16671",
    "number": 16671
   },
+  "rdw": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24939",
+   "number": 24939
+  },
   "re-create": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16672",
    "number": 16672
+  },
+  "re-edit-a-reel-beat-for-beat": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24940",
+   "number": 24940
+  },
+  "re-edit-a-talking-head-from-the-reel-itself": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24941",
+   "number": 24941
   },
   "rea": {
    "stars": 0,
@@ -93671,6 +95751,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16675",
    "number": 16675
+  },
+  "rea-car": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24942",
+   "number": 24942
   },
   "rea-changelog-update": {
    "stars": 0,
@@ -93691,6 +95776,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16679",
    "number": 16679
+  },
+  "rea-remake-v2": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24943",
+   "number": 24943
   },
   "rea-tool-design": {
    "stars": 0,
@@ -93721,6 +95811,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16685",
    "number": 16685
+  },
+  "react-18-to-19": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24944",
+   "number": 24944
   },
   "react-and-nextjs-data-visualization": {
    "stars": 0,
@@ -93882,6 +95977,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16717",
    "number": 16717
   },
+  "react-ui-slop-refactor": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24945",
+   "number": 24945
+  },
   "react-useeffect": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16718",
@@ -93891,6 +95991,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16719",
    "number": 16719
+  },
+  "react-vite-best-practices": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24946",
+   "number": 24946
   },
   "react-vite-dashboard": {
    "stars": 0,
@@ -93946,6 +96051,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16730",
    "number": 16730
+  },
+  "reactions": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24947",
+   "number": 24947
   },
   "reactivate": {
    "stars": 0,
@@ -94067,6 +96177,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16746",
    "number": 16746
   },
+  "readme-art-direction": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24948",
+   "number": 24948
+  },
   "readme-blueprint-generator": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16747",
@@ -94096,6 +96211,16 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16752",
    "number": 16752
+  },
+  "real-closet": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24949",
+   "number": 24949
+  },
+  "real-estate-tours-on-a-laptop": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24950",
+   "number": 24950
   },
   "real-execution-enforcement": {
    "stars": 0,
@@ -94131,6 +96256,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16759",
    "number": 16759
+  },
+  "realler13-film-director": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24951",
+   "number": 24951
   },
   "realtime-systems": {
    "stars": 0,
@@ -94197,6 +96327,41 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16772",
    "number": 16772
   },
+  "rebuild-a-reel-from-4k-with-sound": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24952",
+   "number": 24952
+  },
+  "rebuild-a-viral-reel-from-the-source": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24953",
+   "number": 24953
+  },
+  "rebuild-an-ad-from-its-before-after": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24954",
+   "number": 24954
+  },
+  "rebuild-an-edit-from-an-edited-source": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24955",
+   "number": 24955
+  },
+  "rebuild-an-edit-voice-and-all": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24956",
+   "number": 24956
+  },
+  "rebuild-an-edit-with-your-own-mark": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24957",
+   "number": 24957
+  },
+  "rebuild-video": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24958",
+   "number": 24958
+  },
   "rebuttal": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16773",
@@ -94262,6 +96427,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16785",
    "number": 16785
   },
+  "rechear-ficha": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24959",
+   "number": 24959
+  },
+  "rechtspraak": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24960",
+   "number": 24960
+  },
   "reciclar": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16786",
@@ -94282,6 +96457,16 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16789",
    "number": 16789
   },
+  "recolour-the-graphics-keep-the-room": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24961",
+   "number": 24961
+  },
+  "recolour-when-the-room-matches": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24962",
+   "number": 24962
+  },
   "recommend-contacts": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16790",
@@ -94292,15 +96477,50 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16791",
    "number": 16791
   },
+  "recon-code": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24963",
+   "number": 24963
+  },
   "recon-for-sec": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16792",
    "number": 16792
   },
+  "recon-investigate": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24964",
+   "number": 24964
+  },
+  "recon-names": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24965",
+   "number": 24965
+  },
+  "recon-network": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24966",
+   "number": 24966
+  },
+  "recon-oneliners": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24967",
+   "number": 24967
+  },
+  "recon-ownership": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24968",
+   "number": 24968
+  },
   "recon-scope-triage": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16793",
    "number": 16793
+  },
+  "recon-triage": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24969",
+   "number": 24969
   },
   "reconciliation": {
    "stars": 0,
@@ -94387,10 +96607,20 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16806",
    "number": 16806
   },
+  "recurring-patterns": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24970",
+   "number": 24970
+  },
   "recursive-context-pruning-token-budgeting": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16807",
    "number": 16807
+  },
+  "recut": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24971",
+   "number": 24971
   },
   "red-green-proof": {
    "stars": 0,
@@ -94416,6 +96646,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16812",
    "number": 16812
+  },
+  "red-team-operations": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24972",
+   "number": 24972
   },
   "red-team-tactics": {
    "stars": 0,
@@ -94522,6 +96757,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16833",
    "number": 16833
   },
+  "redirector-operations": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24973",
+   "number": 24973
+  },
   "redis": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16834",
@@ -94627,6 +96867,11 @@
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16854",
    "number": 16854
   },
+  "redraw-a-graphics-heavy-edit": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24974",
+   "number": 24974
+  },
   "redteam-mindset": {
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16855",
@@ -94636,6 +96881,11 @@
    "stars": 0,
    "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/16856",
    "number": 16856
+  },
+  "reduce-ai-costs": {
+   "stars": 0,
+   "discussion": "https://github.com/zixwei/skillpedia-stars/discussions/24975",
+   "number": 24975
   },
   "reducing-entropy": {
    "stars": 0,
